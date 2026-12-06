@@ -1,5 +1,5 @@
 {
-  "updatedAtIst": "06 Dec 2026, 20:07 IST",
+  "updatedAtIst": "06 Dec 2026, 20:17 IST",
   "sessionDate": "Sunday, 06 December 2026",
   "scenarioBadge": "YELLOW — Selective / Two-Way",
   "niftyPivot": "25,653",
@@ -202,16 +202,17 @@
     },
     {
       "id": "cat-8",
-      "title": "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Bearish",
-      "summary": "Top stocks to buy: Kkunal V Parar, Vice-president of technical research and algo, Choice Broking has recommended three stocks to buy next week.",
+      "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+      "category": "Macro & RBI",
+      "impact": "High",
+      "sentiment": "Mixed / Structural",
+      "summary": "A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging markets. This time, they are staying put.",
       "tickers": [
-        "NIFTY"
+        "NIFTY",
+        "BANKNIFTY"
       ],
       "source": "Livemint Markets",
-      "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html"
+      "url": "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
     }
   ],
   "stocks": [
