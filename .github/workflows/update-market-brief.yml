@@ -1,0 +1,36 @@
+name: Update NSE Pre-Market Brief
+
+on:
+  schedule:
+    # 03:15 UTC = 08:45 AM IST (Monday to Friday)
+    - cron: '15 3 * * 1-5'
+  workflow_dispatch: # Allows manual 1-click refresh from the GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch Indian Market Brief, Catalysts & Intraday Movers
+        run: python scripts/fetch_market_data.py
+
+      - name: Commit updated data.json
+        run: |
+          git config user.name "NSE Pulse Bot"
+          git config user.email "actions@github.com"
+          git add data.json
+          git diff --staged --quiet || git commit -m "chore: update pre-market brief ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push

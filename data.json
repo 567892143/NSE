@@ -1,0 +1,281 @@
+{
+  "updatedAtIst": "05 Dec 2026, 20:30 IST",
+  "sessionDate": "Monday, 7 December 2026",
+  "scenarioBadge": "YELLOW — Selective / Two-Way",
+  "niftyPivot": "25,781",
+  "kpis": [
+    {
+      "label": "NIFTY 50",
+      "value": "25,698.90",
+      "delta": "+50.40 (+0.20%)",
+      "positive": true,
+      "sub": "Open 25,677.65 · High 25,802.65"
+    },
+    {
+      "label": "BSE SENSEX",
+      "value": "83,796.94",
+      "delta": "+429.60 (+0.52%)",
+      "positive": true,
+      "sub": "Snapped 3-day losing streak"
+    },
+    {
+      "label": "BANK NIFTY",
+      "value": "64,118.75",
+      "delta": "+954.80 (+1.51%)",
+      "positive": true,
+      "sub": "Key watch: hold above 64,000"
+    },
+    {
+      "label": "INDIA VIX",
+      "value": "15.10",
+      "delta": "-0.26 (-1.69%)",
+      "positive": true,
+      "sub": "Lowest close since 19 Oct"
+    },
+    {
+      "label": "USD / INR",
+      "value": "₹92.98",
+      "delta": "Near ₹93.00",
+      "positive": false,
+      "sub": "Weekly range ₹91.55–₹93.20"
+    },
+    {
+      "label": "BRENT CRUDE",
+      "value": "$92.18",
+      "delta": "-0.80% / bbl",
+      "positive": true,
+      "sub": "Slight relief for OMCs"
+    }
+  ],
+  "pivots": [
+    {
+      "label": "R3 Classic Pivot",
+      "level": "26,321",
+      "note": "+1.90% from Futures",
+      "tone": "res"
+    },
+    {
+      "label": "R2 Classic Pivot",
+      "level": "26,120",
+      "note": "+1.13% · Upper Resistance",
+      "tone": "res"
+    },
+    {
+      "label": "R1 Classic Pivot",
+      "level": "25,982",
+      "note": "+0.59% · Near 26k Call Wall",
+      "tone": "res"
+    },
+    {
+      "label": "Previous High (4 Dec)",
+      "level": "25,919",
+      "note": "+0.35% · Immediate Hurdle",
+      "tone": "res"
+    },
+    {
+      "label": "NIFTY Futures Close",
+      "level": "25,829.20",
+      "note": "+0.21% · Short Covering (-0.74% OI)",
+      "tone": "spot"
+    },
+    {
+      "label": "Classic Pivot (7 Dec)",
+      "level": "25,781",
+      "note": "Key Bull/Bear Line (Price Above)",
+      "tone": "pivot"
+    },
+    {
+      "label": "S1 Classic Pivot",
+      "level": "25,643",
+      "note": "-0.72% · Immediate Support",
+      "tone": "sup"
+    },
+    {
+      "label": "Previous Low (4 Dec)",
+      "level": "25,580",
+      "note": "-0.96% · Swing Floor",
+      "tone": "sup"
+    },
+    {
+      "label": "S2 Classic Pivot",
+      "level": "25,442",
+      "note": "-1.50% · Deep Support",
+      "tone": "sup"
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "cat-rbi",
+      "title": "RBI Hikes Repo Rate by 50 bps to 6.00% (Unanimous 6-0 Vote)",
+      "category": "Macro & RBI",
+      "impact": "High",
+      "sentiment": "Mixed / Structural",
+      "summary": "Following October headline CPI hitting 6.09% (above the 6% tolerance band), the RBI MPC delivered a larger-than-expected 50 bps hike with Q4 FY27 inflation projected at 6.1%. Banks rallied on margin expectations while NBFCs, Cement, and Realty saw selling.",
+      "tickers": [
+        "AXISBANK",
+        "KOTAKBANK",
+        "BAJFINANCE",
+        "ULTRACEMCO"
+      ],
+      "source": "NiftyTrader / Trendlyne",
+      "url": "https://trendlyne.com/posts/5973762/market-closes-higher-as-banking-stocks-rally-after-rbis-50-bps-rate-hike"
+    },
+    {
+      "id": "cat-sebi",
+      "title": "SEBI Revised Closing Auction Session (CAS) Goes Live Mon, 7 Dec",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Mixed / Structural",
+      "summary": "Normal cash market hours return to 9:15 AM–3:30 PM IST across all stocks. Eligible F&O-linked stocks enter a 10-minute CAS from 3:30–3:40 PM IST, and expiry-day derivative settlement reverts to the 30-minute VWAP mechanism.",
+      "tickers": [
+        "NIFTY",
+        "BANKNIFTY"
+      ],
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/sebi-s-new-closing-auction-starts-december-7-what-it-means-for-mutual-fund-investors/article-204356/"
+    },
+    {
+      "id": "cat-drreddy",
+      "title": "Dr. Reddy's Labs Receives USFDA Approval for Oncology Biosimilars",
+      "category": "Corporate",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "Dr. Reddy's Laboratories secured USFDA approval for biosimilars targeting bone complications in cancer patients. Closed Friday at ₹1,383.60 (-1.52%), right on its 20-DMA (₹1,383.90).",
+      "tickers": [
+        "DRREDDY"
+      ],
+      "source": "Groww / The Hindu BusinessLine",
+      "url": "https://groww.in/stock-feed"
+    },
+    {
+      "id": "cat-coalindia",
+      "title": "Coal India Backs ₹19,000 Cr BHEL JV Debt; Nov Coal Output Up 4.2%",
+      "category": "Corporate",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "Coal India approved sponsor support for its BHEL joint venture to raise ₹19,000 crore in debt. India's November coal production rose 4.2% YoY to 96.6 MT with offtake jumping 9.3%.",
+      "tickers": [
+        "COALINDIA"
+      ],
+      "source": "Groww / The Hindu",
+      "url": "https://groww.in/stock-feed"
+    },
+    {
+      "id": "cat-ustech",
+      "title": "US Tech Pullback on Friday: Nvidia -7.81%, Microsoft -3.66%, Dow -0.71%",
+      "category": "Global & Commodities",
+      "impact": "High",
+      "sentiment": "Bearish",
+      "summary": "Wall Street ended lower on Dec 4 with Dow falling 366.19 points and US 10-Year Treasury yields hovering near 5.10%. Watch Indian IT leaders (HCLTECH, TECHM, TCS) on Monday morning.",
+      "tickers": [
+        "HCLTECH",
+        "TECHM",
+        "TCS"
+      ],
+      "source": "Markets Insider / HST Wealth",
+      "url": "https://markets.businessinsider.com/index/dow_jones"
+    }
+  ],
+  "stocks": [
+    {
+      "id": "HCLTECH",
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies Ltd",
+      "sector": "IT",
+      "ltp": 1438.8,
+      "change": 4.37,
+      "bias": "Bullish",
+      "note": "Top Nifty 50 gainer Friday (51.07L vol, ₹728.93 Cr turnover). Watch 15-min ORB vs US tech pullback."
+    },
+    {
+      "id": "AXISBANK",
+      "symbol": "AXISBANK",
+      "name": "Axis Bank Ltd",
+      "sector": "Banking",
+      "ltp": 1443.0,
+      "change": 2.52,
+      "bias": "Bullish",
+      "note": "Heavy institutional flow (₹1,872.17 Cr turnover); leading Bank Nifty above 64,000 post-RBI hike."
+    },
+    {
+      "id": "KOTAKBANK",
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Banking",
+      "ltp": 529.95,
+      "change": 2.44,
+      "bias": "Bullish",
+      "note": "219.93L shares traded (₹1,164.56 Cr turnover); higher lending rate environment supports bank NIMs."
+    },
+    {
+      "id": "DRREDDY",
+      "symbol": "DRREDDY",
+      "name": "Dr. Reddy's Laboratories",
+      "sector": "Pharma",
+      "ltp": 1383.6,
+      "change": -1.52,
+      "bias": "Catalyst Watch",
+      "note": "Fresh USFDA oncology biosimilar approval; closed near 20-DMA (₹1,383.90), RSI(14) 56.45."
+    },
+    {
+      "id": "COALINDIA",
+      "symbol": "COALINDIA",
+      "name": "Coal India Ltd",
+      "sector": "PSU / Energy",
+      "ltp": 387.5,
+      "change": -0.77,
+      "bias": "Catalyst Watch",
+      "note": "Approved ₹19,000 Cr BHEL JV debt support + Nov coal output +4.2% (offtake +9.3%)."
+    },
+    {
+      "id": "TECHM",
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Ltd",
+      "sector": "IT",
+      "ltp": 913.9,
+      "change": 2.0,
+      "bias": "Bullish",
+      "note": "Strong Nifty IT (+1.94%) momentum; monitor opening gap reaction to weak US tech close."
+    },
+    {
+      "id": "TCS",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT",
+      "ltp": 2546.0,
+      "change": 1.84,
+      "bias": "Bullish",
+      "note": "Top-5 Nifty 50 gainer Friday; heavyweight barometer for IT relative strength."
+    },
+    {
+      "id": "ULTRACEMCO",
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement Ltd",
+      "sector": "Cement",
+      "ltp": 11869.0,
+      "change": -2.9,
+      "bias": "Bearish",
+      "note": "Worst Nifty 50 performer (₹439.96 Cr turnover) as Nifty Cement dropped -1.79% post-RBI hike."
+    },
+    {
+      "id": "BAJFINANCE",
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance Ltd",
+      "sector": "NBFC",
+      "ltp": 1060.5,
+      "change": -2.8,
+      "bias": "Bearish",
+      "note": "Heavy selloff (₹1,103.30 Cr turnover) on higher borrowing cost outlook post-RBI 50 bps hike."
+    },
+    {
+      "id": "TRENT",
+      "symbol": "TRENT",
+      "name": "Trent Ltd",
+      "sector": "Consumer",
+      "ltp": 3354.3,
+      "change": -2.63,
+      "bias": "Bearish",
+      "note": "Consumer discretionary weakness (-1.20% sector); watch breakdown continuation below Friday low."
+    }
+  ]
+}
