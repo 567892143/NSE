@@ -1,179 +1,217 @@
 {
-  "updatedAtIst": "05 Dec 2026, 20:30 IST",
-  "sessionDate": "Monday, 7 December 2026",
+  "updatedAtIst": "06 Dec 2026, 20:07 IST",
+  "sessionDate": "Sunday, 06 December 2026",
   "scenarioBadge": "YELLOW — Selective / Two-Way",
-  "niftyPivot": "25,781",
+  "niftyPivot": "25,653",
   "kpis": [
     {
       "label": "NIFTY 50",
       "value": "25,698.90",
       "delta": "+50.40 (+0.20%)",
       "positive": true,
-      "sub": "Open 25,677.65 · High 25,802.65"
+      "sub": "Range 25,457.15–25,802.65"
     },
     {
       "label": "BSE SENSEX",
       "value": "83,796.94",
-      "delta": "+429.60 (+0.52%)",
+      "delta": "+429.57 (+0.52%)",
       "positive": true,
-      "sub": "Snapped 3-day losing streak"
+      "sub": "Range 82,962.25–84,178.36"
     },
     {
       "label": "BANK NIFTY",
       "value": "64,118.75",
-      "delta": "+954.80 (+1.51%)",
+      "delta": "+843.05 (+1.33%)",
       "positive": true,
-      "sub": "Key watch: hold above 64,000"
+      "sub": "Range 62,616.00–64,379.70"
     },
     {
       "label": "INDIA VIX",
-      "value": "15.10",
-      "delta": "-0.26 (-1.69%)",
+      "value": "15.06",
+      "delta": "-0.25 (-1.63%)",
       "positive": true,
-      "sub": "Lowest close since 19 Oct"
+      "sub": "Range 14.34–16.03"
     },
     {
       "label": "USD / INR",
       "value": "₹92.98",
-      "delta": "Near ₹93.00",
+      "delta": "+0.73 (+0.79%)",
       "positive": false,
-      "sub": "Weekly range ₹91.55–₹93.20"
+      "sub": "Range ₹92.98–₹92.98"
     },
     {
       "label": "BRENT CRUDE",
-      "value": "$92.18",
-      "delta": "-0.80% / bbl",
+      "value": "$91.63",
+      "delta": "-1.31 (-1.41%)",
       "positive": true,
-      "sub": "Slight relief for OMCs"
+      "sub": "Range $90.00–$93.13"
     }
   ],
   "pivots": [
     {
       "label": "R3 Classic Pivot",
-      "level": "26,321",
-      "note": "+1.90% from Futures",
+      "level": "26,194",
+      "note": "Extreme upside resistance",
       "tone": "res"
     },
     {
       "label": "R2 Classic Pivot",
-      "level": "26,120",
-      "note": "+1.13% · Upper Resistance",
+      "level": "25,998",
+      "note": "Secondary resistance zone",
       "tone": "res"
     },
     {
       "label": "R1 Classic Pivot",
-      "level": "25,982",
-      "note": "+0.59% · Near 26k Call Wall",
+      "level": "25,849",
+      "note": "Immediate upside hurdle",
       "tone": "res"
     },
     {
-      "label": "Previous High (4 Dec)",
-      "level": "25,919",
-      "note": "+0.35% · Immediate Hurdle",
+      "label": "Previous High",
+      "level": "25,803",
+      "note": "Prior session high",
       "tone": "res"
     },
     {
-      "label": "NIFTY Futures Close",
-      "level": "25,829.20",
-      "note": "+0.21% · Short Covering (-0.74% OI)",
+      "label": "NIFTY 50 Spot Close",
+      "level": "25,698.90",
+      "note": "Last recorded close",
       "tone": "spot"
     },
     {
-      "label": "Classic Pivot (7 Dec)",
-      "level": "25,781",
-      "note": "Key Bull/Bear Line (Price Above)",
+      "label": "Classic Pivot (P)",
+      "level": "25,653",
+      "note": "Intraday bull/bear decision line",
       "tone": "pivot"
     },
     {
       "label": "S1 Classic Pivot",
-      "level": "25,643",
-      "note": "-0.72% · Immediate Support",
+      "level": "25,503",
+      "note": "Immediate support zone",
       "tone": "sup"
     },
     {
-      "label": "Previous Low (4 Dec)",
-      "level": "25,580",
-      "note": "-0.96% · Swing Floor",
+      "label": "Previous Low",
+      "level": "25,457",
+      "note": "Prior session low",
       "tone": "sup"
     },
     {
       "label": "S2 Classic Pivot",
-      "level": "25,442",
-      "note": "-1.50% · Deep Support",
+      "level": "25,307",
+      "note": "Deep support band",
       "tone": "sup"
     }
   ],
   "catalysts": [
     {
-      "id": "cat-rbi",
-      "title": "RBI Hikes Repo Rate by 50 bps to 6.00% (Unanimous 6-0 Vote)",
-      "category": "Macro & RBI",
-      "impact": "High",
+      "id": "cat-1",
+      "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
+      "category": "Corporate",
+      "impact": "Medium",
       "sentiment": "Mixed / Structural",
-      "summary": "Following October headline CPI hitting 6.09% (above the 6% tolerance band), the RBI MPC delivered a larger-than-expected 50 bps hike with Q4 FY27 inflation projected at 6.1%. Banks rallied on margin expectations while NBFCs, Cement, and Realty saw selling.",
+      "summary": "Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airtel, Bajaj Finance and Eternal, with potential upside of up to 23% over 12 months.",
       "tickers": [
-        "AXISBANK",
-        "KOTAKBANK",
         "BAJFINANCE",
-        "ULTRACEMCO"
+        "BHARTIARTL"
       ],
-      "source": "NiftyTrader / Trendlyne",
-      "url": "https://trendlyne.com/posts/5973762/market-closes-higher-as-banking-stocks-rally-after-rbis-50-bps-rate-hike"
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms"
     },
     {
-      "id": "cat-sebi",
-      "title": "SEBI Revised Closing Auction Session (CAS) Goes Live Mon, 7 Dec",
-      "category": "SEBI Rules",
+      "id": "cat-2",
+      "title": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
+      "category": "Global & Commodities",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downturn to soaring aviation fuel prices and ...",
+      "tickers": [
+        "LT"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms"
+    },
+    {
+      "id": "cat-3",
+      "title": "2026 in crypto: What changed, what held up, and the road ahead for India",
+      "category": "Global & Commodities",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "Normal cash market hours return to 9:15 AM–3:30 PM IST across all stocks. Eligible F&O-linked stocks enter a 10-minute CAS from 3:30–3:40 PM IST, and expiry-day derivative settlement reverts to the 30-minute VWAP mechanism.",
+      "summary": "India's crypto debate must move beyond taxation and risk management to focus on building domestic digital asset businesses. Clear regulations, rationalised taxes and supervised blockchain experiments could help Indian founders retain more ownership, revenue an...",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/mutual-funds/sebi-s-new-closing-auction-starts-december-7-what-it-means-for-mutual-fund-investors/article-204356/"
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms"
     },
     {
-      "id": "cat-drreddy",
-      "title": "Dr. Reddy's Labs Receives USFDA Approval for Oncology Biosimilars",
+      "id": "cat-4",
+      "title": "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
       "category": "Corporate",
-      "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "Dr. Reddy's Laboratories secured USFDA approval for biosimilars targeting bone complications in cancer patients. Closed Friday at ₹1,383.60 (-1.52%), right on its 20-DMA (₹1,383.90).",
+      "impact": "Medium",
+      "sentiment": "Bearish",
+      "summary": "Bitcoin plunged below $42,000 amid a broader crypto selloff driven by concerns over AI and quantum computing threats to digital asset security. Weak risk appetite, heavy liquidations and declining ETF demand added to the pressure, while analysts warned of furt...",
       "tickers": [
-        "DRREDDY"
+        "NIFTY"
       ],
-      "source": "Groww / The Hindu BusinessLine",
-      "url": "https://groww.in/stock-feed"
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms"
     },
     {
-      "id": "cat-coalindia",
-      "title": "Coal India Backs ₹19,000 Cr BHEL JV Debt; Nov Coal Output Up 4.2%",
-      "category": "Corporate",
-      "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "Coal India approved sponsor support for its BHEL joint venture to raise ₹19,000 crore in debt. India's November coal production rose 4.2% YoY to 96.6 MT with offtake jumping 9.3%.",
-      "tickers": [
-        "COALINDIA"
-      ],
-      "source": "Groww / The Hindu",
-      "url": "https://groww.in/stock-feed"
-    },
-    {
-      "id": "cat-ustech",
-      "title": "US Tech Pullback on Friday: Nvidia -7.81%, Microsoft -3.66%, Dow -0.71%",
+      "id": "cat-5",
+      "title": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
       "category": "Global & Commodities",
       "impact": "High",
-      "sentiment": "Bearish",
-      "summary": "Wall Street ended lower on Dec 4 with Dow falling 366.19 points and US 10-Year Treasury yields hovering near 5.10%. Watch Indian IT leaders (HCLTECH, TECHM, TCS) on Monday morning.",
+      "sentiment": "Mixed / Structural",
+      "summary": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
       "tickers": [
-        "HCLTECH",
-        "TECHM",
-        "TCS"
+        "NIFTY",
+        "BANKNIFTY"
       ],
-      "source": "Markets Insider / HST Wealth",
-      "url": "https://markets.businessinsider.com/index/dow_jones"
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms"
+    },
+    {
+      "id": "cat-6",
+      "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Bearish",
+      "summary": "Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks meet specific market capitalisation, share price and trading volume criteria.",
+      "tickers": [
+        "NIFTY",
+        "BANKNIFTY"
+      ],
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms"
+    },
+    {
+      "id": "cat-7",
+      "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Mixed / Structural",
+      "summary": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
+      "tickers": [
+        "NIFTY",
+        "BANKNIFTY"
+      ],
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms"
+    },
+    {
+      "id": "cat-8",
+      "title": "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Bearish",
+      "summary": "Top stocks to buy: Kkunal V Parar, Vice-president of technical research and algo, Choice Broking has recommended three stocks to buy next week.",
+      "tickers": [
+        "NIFTY"
+      ],
+      "source": "Livemint Markets",
+      "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html"
     }
   ],
   "stocks": [
@@ -185,67 +223,7 @@
       "ltp": 1438.8,
       "change": 4.37,
       "bias": "Bullish",
-      "note": "Top Nifty 50 gainer Friday (51.07L vol, ₹728.93 Cr turnover). Watch 15-min ORB vs US tech pullback."
-    },
-    {
-      "id": "AXISBANK",
-      "symbol": "AXISBANK",
-      "name": "Axis Bank Ltd",
-      "sector": "Banking",
-      "ltp": 1443.0,
-      "change": 2.52,
-      "bias": "Bullish",
-      "note": "Heavy institutional flow (₹1,872.17 Cr turnover); leading Bank Nifty above 64,000 post-RBI hike."
-    },
-    {
-      "id": "KOTAKBANK",
-      "symbol": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Banking",
-      "ltp": 529.95,
-      "change": 2.44,
-      "bias": "Bullish",
-      "note": "219.93L shares traded (₹1,164.56 Cr turnover); higher lending rate environment supports bank NIMs."
-    },
-    {
-      "id": "DRREDDY",
-      "symbol": "DRREDDY",
-      "name": "Dr. Reddy's Laboratories",
-      "sector": "Pharma",
-      "ltp": 1383.6,
-      "change": -1.52,
-      "bias": "Catalyst Watch",
-      "note": "Fresh USFDA oncology biosimilar approval; closed near 20-DMA (₹1,383.90), RSI(14) 56.45."
-    },
-    {
-      "id": "COALINDIA",
-      "symbol": "COALINDIA",
-      "name": "Coal India Ltd",
-      "sector": "PSU / Energy",
-      "ltp": 387.5,
-      "change": -0.77,
-      "bias": "Catalyst Watch",
-      "note": "Approved ₹19,000 Cr BHEL JV debt support + Nov coal output +4.2% (offtake +9.3%)."
-    },
-    {
-      "id": "TECHM",
-      "symbol": "TECHM",
-      "name": "Tech Mahindra Ltd",
-      "sector": "IT",
-      "ltp": 913.9,
-      "change": 2.0,
-      "bias": "Bullish",
-      "note": "Strong Nifty IT (+1.94%) momentum; monitor opening gap reaction to weak US tech close."
-    },
-    {
-      "id": "TCS",
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services",
-      "sector": "IT",
-      "ltp": 2546.0,
-      "change": 1.84,
-      "bias": "Bullish",
-      "note": "Top-5 Nifty 50 gainer Friday; heavyweight barometer for IT relative strength."
+      "note": "Prior range ₹1,392.30–₹1,441.00; watch 15-min ORB above ₹1,441.00 or below ₹1,392.30."
     },
     {
       "id": "ULTRACEMCO",
@@ -255,7 +233,7 @@
       "ltp": 11869.0,
       "change": -2.9,
       "bias": "Bearish",
-      "note": "Worst Nifty 50 performer (₹439.96 Cr turnover) as Nifty Cement dropped -1.79% post-RBI hike."
+      "note": "Prior range ₹11,869.00–₹12,248.00; watch 15-min ORB above ₹12,248.00 or below ₹11,869.00."
     },
     {
       "id": "BAJFINANCE",
@@ -265,7 +243,7 @@
       "ltp": 1060.5,
       "change": -2.8,
       "bias": "Bearish",
-      "note": "Heavy selloff (₹1,103.30 Cr turnover) on higher borrowing cost outlook post-RBI 50 bps hike."
+      "note": "Prior range ₹1,053.40–₹1,089.00; watch 15-min ORB above ₹1,089.00 or below ₹1,053.40."
     },
     {
       "id": "TRENT",
@@ -275,7 +253,67 @@
       "ltp": 3354.3,
       "change": -2.63,
       "bias": "Bearish",
-      "note": "Consumer discretionary weakness (-1.20% sector); watch breakdown continuation below Friday low."
+      "note": "Prior range ₹3,308.00–₹3,439.90; watch 15-min ORB above ₹3,439.90 or below ₹3,308.00."
+    },
+    {
+      "id": "AXISBANK",
+      "symbol": "AXISBANK",
+      "name": "Axis Bank Ltd",
+      "sector": "Banking",
+      "ltp": 1443.0,
+      "change": 2.52,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,400.00–₹1,462.70; watch 15-min ORB above ₹1,462.70 or below ₹1,400.00."
+    },
+    {
+      "id": "KOTAKBANK",
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Banking",
+      "ltp": 529.95,
+      "change": 2.44,
+      "bias": "Bullish",
+      "note": "Prior range ₹514.00–₹537.05; watch 15-min ORB above ₹537.05 or below ₹514.00."
+    },
+    {
+      "id": "TECHM",
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Ltd",
+      "sector": "IT",
+      "ltp": 913.9,
+      "change": 2.0,
+      "bias": "Bullish",
+      "note": "Prior range ₹904.00–₹925.00; watch 15-min ORB above ₹925.00 or below ₹904.00."
+    },
+    {
+      "id": "TCS",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT",
+      "ltp": 2546.0,
+      "change": 1.84,
+      "bias": "Bullish",
+      "note": "Prior range ₹2,519.90–₹2,562.70; watch 15-min ORB above ₹2,562.70 or below ₹2,519.90."
+    },
+    {
+      "id": "INFY",
+      "symbol": "INFY",
+      "name": "Infosys Ltd",
+      "sector": "IT",
+      "ltp": 1171.3,
+      "change": 1.69,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,158.10–₹1,180.90; watch 15-min ORB above ₹1,180.90 or below ₹1,158.10."
+    },
+    {
+      "id": "DRREDDY",
+      "symbol": "DRREDDY",
+      "name": "Dr. Reddy's Laboratories",
+      "sector": "Pharma",
+      "ltp": 1383.6,
+      "change": -1.52,
+      "bias": "Bearish",
+      "note": "Prior range ₹1,377.40–₹1,408.60; watch 15-min ORB above ₹1,408.60 or below ₹1,377.40."
     }
   ]
 }
