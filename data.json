@@ -1,104 +1,104 @@
 {
-  "updatedAtIst": "06 Dec 2026, 20:17 IST",
-  "sessionDate": "Sunday, 06 December 2026",
+  "updatedAtIst": "07 Dec 2026, 13:58 IST",
+  "sessionDate": "Monday, 07 December 2026",
   "scenarioBadge": "YELLOW — Selective / Two-Way",
-  "niftyPivot": "25,653",
+  "niftyPivot": "25,742",
   "kpis": [
     {
       "label": "NIFTY 50",
-      "value": "25,698.90",
-      "delta": "+50.40 (+0.20%)",
+      "value": "25,753.80",
+      "delta": "+54.90 (+0.21%)",
       "positive": true,
-      "sub": "Range 25,457.15–25,802.65"
+      "sub": "Range 25,677.00–25,796.45"
     },
     {
       "label": "BSE SENSEX",
-      "value": "83,796.94",
-      "delta": "+429.57 (+0.52%)",
+      "value": "83,961.01",
+      "delta": "+164.07 (+0.20%)",
       "positive": true,
-      "sub": "Range 82,962.25–84,178.36"
+      "sub": "Range 83,694.59–84,123.47"
     },
     {
       "label": "BANK NIFTY",
-      "value": "64,118.75",
-      "delta": "+843.05 (+1.33%)",
-      "positive": true,
-      "sub": "Range 62,616.00–64,379.70"
+      "value": "63,899.40",
+      "delta": "-219.35 (-0.34%)",
+      "positive": false,
+      "sub": "Range 63,698.35–64,277.00"
     },
     {
       "label": "INDIA VIX",
-      "value": "15.06",
-      "delta": "-0.25 (-1.63%)",
-      "positive": true,
-      "sub": "Range 14.34–16.03"
+      "value": "15.08",
+      "delta": "+0.02 (+0.13%)",
+      "positive": false,
+      "sub": "Range 13.99–15.72"
     },
     {
       "label": "USD / INR",
-      "value": "₹92.98",
-      "delta": "+0.73 (+0.79%)",
+      "value": "₹92.83",
+      "delta": "+0.58 (+0.63%)",
       "positive": false,
-      "sub": "Range ₹92.98–₹92.98"
+      "sub": "Range ₹92.63–₹92.98"
     },
     {
       "label": "BRENT CRUDE",
-      "value": "$91.63",
-      "delta": "-1.31 (-1.41%)",
-      "positive": true,
-      "sub": "Range $90.00–$93.13"
+      "value": "$93.06",
+      "delta": "+1.43 (+1.56%)",
+      "positive": false,
+      "sub": "Range $91.21–$93.28"
     }
   ],
   "pivots": [
     {
       "label": "R3 Classic Pivot",
-      "level": "26,194",
+      "level": "25,927",
       "note": "Extreme upside resistance",
       "tone": "res"
     },
     {
       "label": "R2 Classic Pivot",
-      "level": "25,998",
+      "level": "25,862",
       "note": "Secondary resistance zone",
       "tone": "res"
     },
     {
       "label": "R1 Classic Pivot",
-      "level": "25,849",
+      "level": "25,808",
       "note": "Immediate upside hurdle",
       "tone": "res"
     },
     {
       "label": "Previous High",
-      "level": "25,803",
+      "level": "25,796",
       "note": "Prior session high",
       "tone": "res"
     },
     {
       "label": "NIFTY 50 Spot Close",
-      "level": "25,698.90",
+      "level": "25,753.80",
       "note": "Last recorded close",
       "tone": "spot"
     },
     {
       "label": "Classic Pivot (P)",
-      "level": "25,653",
+      "level": "25,742",
       "note": "Intraday bull/bear decision line",
       "tone": "pivot"
     },
     {
       "label": "S1 Classic Pivot",
-      "level": "25,503",
+      "level": "25,688",
       "note": "Immediate support zone",
       "tone": "sup"
     },
     {
       "label": "Previous Low",
-      "level": "25,457",
+      "level": "25,677",
       "note": "Prior session low",
       "tone": "sup"
     },
     {
       "label": "S2 Classic Pivot",
-      "level": "25,307",
+      "level": "25,623",
       "note": "Deep support band",
       "tone": "sup"
     }
@@ -106,113 +106,112 @@
   "catalysts": [
     {
       "id": "cat-1",
-      "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Mixed / Structural",
-      "summary": "Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airtel, Bajaj Finance and Eternal, with potential upside of up to 23% over 12 months.",
-      "tickers": [
-        "BAJFINANCE",
-        "BHARTIARTL"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms"
-    },
-    {
-      "id": "cat-2",
-      "title": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
-      "category": "Global & Commodities",
+      "title": "India bonds steady as traders await Fed decision",
+      "category": "Macro & RBI",
       "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downturn to soaring aviation fuel prices and ...",
-      "tickers": [
-        "LT"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms"
-    },
-    {
-      "id": "cat-3",
-      "title": "2026 in crypto: What changed, what held up, and the road ahead for India",
-      "category": "Global & Commodities",
-      "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "India's crypto debate must move beyond taxation and risk management to focus on building domestic digital asset businesses. Clear regulations, rationalised taxes and supervised blockchain experiments could help Indian founders retain more ownership, revenue an...",
+      "sentiment": "Bearish",
+      "summary": "Indian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing US yields. A substantial bond supply of approximately 320 bil...",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms"
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms"
+    },
+    {
+      "id": "cat-2",
+      "title": "23-hour US stock trading begins: Opportunities and risks for global investors",
+      "category": "Macro & RBI",
+      "impact": "High",
+      "sentiment": "Mixed / Structural",
+      "summary": "U.S. exchanges have introduced 23-hour weekday stock trading to give global investors greater access, but thinner overnight liquidity could mean wider spreads and more volatility. The shift also comes as markets weigh Nvidia-related concerns and the Fed’s fina...",
+      "tickers": [
+        "NIFTY",
+        "BANKNIFTY"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms"
+    },
+    {
+      "id": "cat-3",
+      "title": "India bonds seen rising as Treasury yields dip on weak US data",
+      "category": "Macro & RBI",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "Indian government bonds are anticipated to rise following the decline in US Treasury yields due to weaker economic data. The benchmark 6.94% 2036 India bond yield is expected to range between 7.28% and 7.32% on Monday. The Reserve Bank of India raised the repo...",
+      "tickers": [
+        "NIFTY",
+        "BANKNIFTY"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms"
     },
     {
       "id": "cat-4",
-      "title": "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
+      "title": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
       "category": "Corporate",
       "impact": "Medium",
-      "sentiment": "Bearish",
-      "summary": "Bitcoin plunged below $42,000 amid a broader crypto selloff driven by concerns over AI and quantum computing threats to digital asset security. Weak risk appetite, heavy liquidations and declining ETF demand added to the pressure, while analysts warned of furt...",
+      "sentiment": "Mixed / Structural",
+      "summary": "Market experts identify five stocks, including Tata Motors CV, Cohance Lifesciences and BDL, with short-term upside potential of up to 20%, based on technical indicators and price patterns.",
       "tickers": [
         "NIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
       "id": "cat-5",
-      "title": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
-      "category": "Global & Commodities",
+      "title": "Global Markets: 5 key triggers investors will track this week",
+      "category": "Macro & RBI",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
+      "summary": "Global markets brace for key central bank rate decisions, inflation data and China’s economic indicators, while AI valuation concerns, technology stock volatility and diverging monetary policy outlooks shape investor sentiment heading into 2027.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-5-key-triggers-investors-will-track-this-week/slideshow/136516838.cms"
     },
     {
       "id": "cat-6",
-      "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+      "title": "Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years",
       "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Bearish",
-      "summary": "Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks meet specific market capitalisation, share price and trading volume criteria.",
+      "summary": "Ashok Leyland, L&amp;T Technology Services and Escorts Kubota have steadily increased the share of profits distributed to shareholders over five consecutive years.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-3-midcap-stocks-with-a-rising-dividend-payout-ratio-for-5-consecutive-years/slideshow/136516883.cms"
     },
     {
       "id": "cat-7",
-      "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
-      "category": "SEBI Rules",
-      "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
+      "title": "Tata Motors among 5 stocks showing White Marubozu pattern",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Bullish",
+      "summary": "Five Nifty 500 stocks, including Tata Motors, Bank of India and eClerx Services, featured on StockEdge's White Marubozu bullish scanner on December 7, indicating strong buying momentum during the session.",
       "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
+        "NIFTY"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms"
     },
     {
       "id": "cat-8",
-      "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-      "category": "Macro & RBI",
-      "impact": "High",
+      "title": "Ola Electric Mobility among 3 stocks that closed above VWAP",
+      "category": "Corporate",
+      "impact": "Medium",
       "sentiment": "Mixed / Structural",
-      "summary": "A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging markets. This time, they are staying put.",
+      "summary": "When a stock closes above its VWAP, it means its closing price is higher than its volume-weighted average traded price during the day.",
       "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
+        "NIFTY"
       ],
-      "source": "Livemint Markets",
-      "url": "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-mobility-among-3-stocks-that-closed-above-vwap/slideshow/136514343.cms"
     }
   ],
   "stocks": [
@@ -221,100 +220,100 @@
       "symbol": "HCLTECH",
       "name": "HCL Technologies Ltd",
       "sector": "IT",
-      "ltp": 1438.8,
-      "change": 4.37,
+      "ltp": 1514.8,
+      "change": 5.28,
       "bias": "Bullish",
-      "note": "Prior range ₹1,392.30–₹1,441.00; watch 15-min ORB above ₹1,441.00 or below ₹1,392.30."
-    },
-    {
-      "id": "ULTRACEMCO",
-      "symbol": "ULTRACEMCO",
-      "name": "UltraTech Cement Ltd",
-      "sector": "Cement",
-      "ltp": 11869.0,
-      "change": -2.9,
-      "bias": "Bearish",
-      "note": "Prior range ₹11,869.00–₹12,248.00; watch 15-min ORB above ₹12,248.00 or below ₹11,869.00."
-    },
-    {
-      "id": "BAJFINANCE",
-      "symbol": "BAJFINANCE",
-      "name": "Bajaj Finance Ltd",
-      "sector": "NBFC",
-      "ltp": 1060.5,
-      "change": -2.8,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,053.40–₹1,089.00; watch 15-min ORB above ₹1,089.00 or below ₹1,053.40."
-    },
-    {
-      "id": "TRENT",
-      "symbol": "TRENT",
-      "name": "Trent Ltd",
-      "sector": "Consumer",
-      "ltp": 3354.3,
-      "change": -2.63,
-      "bias": "Bearish",
-      "note": "Prior range ₹3,308.00–₹3,439.90; watch 15-min ORB above ₹3,439.90 or below ₹3,308.00."
-    },
-    {
-      "id": "AXISBANK",
-      "symbol": "AXISBANK",
-      "name": "Axis Bank Ltd",
-      "sector": "Banking",
-      "ltp": 1443.0,
-      "change": 2.52,
-      "bias": "Bullish",
-      "note": "Prior range ₹1,400.00–₹1,462.70; watch 15-min ORB above ₹1,462.70 or below ₹1,400.00."
-    },
-    {
-      "id": "KOTAKBANK",
-      "symbol": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Banking",
-      "ltp": 529.95,
-      "change": 2.44,
-      "bias": "Bullish",
-      "note": "Prior range ₹514.00–₹537.05; watch 15-min ORB above ₹537.05 or below ₹514.00."
+      "note": "Prior range ₹1,448.00–₹1,516.40; watch 15-min ORB above ₹1,516.40 or below ₹1,448.00."
     },
     {
       "id": "TECHM",
       "symbol": "TECHM",
       "name": "Tech Mahindra Ltd",
       "sector": "IT",
-      "ltp": 913.9,
-      "change": 2.0,
+      "ltp": 958.1,
+      "change": 4.84,
       "bias": "Bullish",
-      "note": "Prior range ₹904.00–₹925.00; watch 15-min ORB above ₹925.00 or below ₹904.00."
+      "note": "Prior range ₹917.00–₹964.00; watch 15-min ORB above ₹964.00 or below ₹917.00."
     },
     {
       "id": "TCS",
       "symbol": "TCS",
       "name": "Tata Consultancy Services",
       "sector": "IT",
-      "ltp": 2546.0,
-      "change": 1.84,
+      "ltp": 2661.4,
+      "change": 4.53,
       "bias": "Bullish",
-      "note": "Prior range ₹2,519.90–₹2,562.70; watch 15-min ORB above ₹2,562.70 or below ₹2,519.90."
+      "note": "Prior range ₹2,555.50–₹2,662.80; watch 15-min ORB above ₹2,662.80 or below ₹2,555.50."
     },
     {
       "id": "INFY",
       "symbol": "INFY",
       "name": "Infosys Ltd",
       "sector": "IT",
-      "ltp": 1171.3,
-      "change": 1.69,
+      "ltp": 1221.5,
+      "change": 4.29,
       "bias": "Bullish",
-      "note": "Prior range ₹1,158.10–₹1,180.90; watch 15-min ORB above ₹1,180.90 or below ₹1,158.10."
+      "note": "Prior range ₹1,182.10–₹1,223.00; watch 15-min ORB above ₹1,223.00 or below ₹1,182.10."
     },
     {
       "id": "DRREDDY",
       "symbol": "DRREDDY",
       "name": "Dr. Reddy's Laboratories",
       "sector": "Pharma",
-      "ltp": 1383.6,
-      "change": -1.52,
+      "ltp": 1432.8,
+      "change": 3.56,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,392.10–₹1,441.00; watch 15-min ORB above ₹1,441.00 or below ₹1,392.10."
+    },
+    {
+      "id": "SUNPHARMA",
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Ind.",
+      "sector": "Pharma",
+      "ltp": 1907.5,
+      "change": 1.87,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,883.70–₹1,914.00; watch 15-min ORB above ₹1,914.00 or below ₹1,883.70."
+    },
+    {
+      "id": "KOTAKBANK",
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Banking",
+      "ltp": 521.1,
+      "change": -1.67,
       "bias": "Bearish",
-      "note": "Prior range ₹1,377.40–₹1,408.60; watch 15-min ORB above ₹1,408.60 or below ₹1,377.40."
+      "note": "Prior range ₹516.90–₹529.00; watch 15-min ORB above ₹529.00 or below ₹516.90."
+    },
+    {
+      "id": "TRENT",
+      "symbol": "TRENT",
+      "name": "Trent Ltd",
+      "sector": "Consumer",
+      "ltp": 3310.4,
+      "change": -1.31,
+      "bias": "Bearish",
+      "note": "Prior range ₹3,307.30–₹3,373.30; watch 15-min ORB above ₹3,373.30 or below ₹3,307.30."
+    },
+    {
+      "id": "M&M",
+      "symbol": "M&M",
+      "name": "Mahindra & Mahindra",
+      "sector": "Auto",
+      "ltp": 3340.9,
+      "change": -1.3,
+      "bias": "Bearish",
+      "note": "Prior range ₹3,339.70–₹3,391.20; watch 15-min ORB above ₹3,391.20 or below ₹3,339.70."
+    },
+    {
+      "id": "BHARTIARTL",
+      "symbol": "BHARTIARTL",
+      "name": "Bharti Airtel Ltd",
+      "sector": "Telecom",
+      "ltp": 2024.5,
+      "change": -1.2,
+      "bias": "Bearish",
+      "note": "Prior range ₹2,021.50–₹2,054.30; watch 15-min ORB above ₹2,054.30 or below ₹2,021.50."
     }
   ]
 }
