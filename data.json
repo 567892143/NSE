@@ -1,104 +1,104 @@
 {
-  "updatedAtIst": "08 Dec 2026, 19:45 IST",
-  "sessionDate": "Tuesday, 08 December 2026",
+  "updatedAtIst": "09 Dec 2026, 21:58 IST",
+  "sessionDate": "Wednesday, 09 December 2026",
   "scenarioBadge": "YELLOW — Selective / Two-Way",
-  "niftyPivot": "25,984",
+  "niftyPivot": "25,948",
   "kpis": [
     {
       "label": "NIFTY 50",
-      "value": "25,935.35",
-      "delta": "+14.15 (+0.05%)",
+      "value": "25,963.35",
+      "delta": "+28.00 (+0.11%)",
       "positive": true,
-      "sub": "Range 25,873.95–26,142.05"
+      "sub": "Range 25,840.20–26,041.85"
     },
     {
       "label": "BSE SENSEX",
-      "value": "84,539.02",
-      "delta": "+60.89 (+0.07%)",
+      "value": "84,492.79",
+      "delta": "+85.85 (+0.10%)",
       "positive": true,
-      "sub": "Range 84,325.91–85,230.97"
+      "sub": "Range 84,222.16–84,925.69"
     },
     {
       "label": "BANK NIFTY",
-      "value": "64,155.65",
-      "delta": "-109.95 (-0.17%)",
-      "positive": false,
-      "sub": "Range 64,097.90–64,708.75"
+      "value": "64,295.95",
+      "delta": "+140.30 (+0.22%)",
+      "positive": true,
+      "sub": "Range 63,985.80–64,570.75"
     },
     {
       "label": "INDIA VIX",
       "value": "14.43",
-      "delta": "-0.53 (-3.53%)",
-      "positive": true,
-      "sub": "Range 14.01–14.96"
+      "delta": "+0.00 (+0.02%)",
+      "positive": false,
+      "sub": "Range 13.69–14.78"
     },
     {
       "label": "USD / INR",
-      "value": "₹92.53",
-      "delta": "-0.45 (-0.48%)",
+      "value": "₹92.43",
+      "delta": "-0.30 (-0.32%)",
       "positive": true,
-      "sub": "Range ₹92.45–₹92.72"
+      "sub": "Range ₹92.27–₹92.71"
     },
     {
       "label": "BRENT CRUDE",
-      "value": "$90.26",
-      "delta": "+0.37 (+0.41%)",
-      "positive": false,
-      "sub": "Range $89.16–$90.93"
+      "value": "$88.35",
+      "delta": "-2.40 (-2.64%)",
+      "positive": true,
+      "sub": "Range $87.87–$89.13"
     }
   ],
   "pivots": [
     {
       "label": "R3 Classic Pivot",
-      "level": "26,362",
+      "level": "26,258",
       "note": "Extreme upside resistance",
       "tone": "res"
     },
     {
       "label": "R2 Classic Pivot",
-      "level": "26,252",
+      "level": "26,150",
       "note": "Secondary resistance zone",
       "tone": "res"
     },
     {
       "label": "R1 Classic Pivot",
-      "level": "26,094",
+      "level": "26,057",
       "note": "Immediate upside hurdle",
       "tone": "res"
     },
     {
       "label": "Previous High",
-      "level": "26,142",
+      "level": "26,042",
       "note": "Prior session high",
       "tone": "res"
     },
     {
       "label": "NIFTY 50 Spot Close",
-      "level": "25,935.35",
+      "level": "25,963.35",
       "note": "Last recorded close",
       "tone": "spot"
     },
     {
       "label": "Classic Pivot (P)",
-      "level": "25,984",
+      "level": "25,948",
       "note": "Intraday bull/bear decision line",
       "tone": "pivot"
     },
     {
       "label": "S1 Classic Pivot",
-      "level": "25,826",
+      "level": "25,855",
       "note": "Immediate support zone",
       "tone": "sup"
     },
     {
       "label": "Previous Low",
-      "level": "25,874",
+      "level": "25,840",
       "note": "Prior session low",
       "tone": "sup"
     },
     {
       "label": "S2 Classic Pivot",
-      "level": "25,716",
+      "level": "25,747",
       "note": "Deep support band",
       "tone": "sup"
     }
@@ -106,112 +106,111 @@
   "catalysts": [
     {
       "id": "cat-1",
-      "title": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Bearish",
-      "summary": "Tesla and SpaceX have abandoned merger talks after failing to agree on valuation and deal terms. The collapse raises questions about Tesla's standalone growth prospects and Musk's broader AI ambitions.",
+      "title": "Market Trading Guide: Eternal, Ather among 4 stocks to buy on Thursday for healthy returns",
+      "category": "Macro & RBI",
+      "impact": "High",
+      "sentiment": "Mixed / Structural",
+      "summary": "​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bulli...",
       "tickers": [
-        "NIFTY"
+        "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-ather-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms"
     },
     {
       "id": "cat-2",
-      "title": "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month",
-      "category": "SEBI Rules",
-      "impact": "High",
-      "sentiment": "Bearish",
-      "summary": "Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Corp, touched fresh 52-week lows on Tuesday as the Sensex plunged over 800 points from its intraday high, highlighting continued weakness across several market segments.",
+      "title": "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Mixed / Structural",
+      "summary": "In addition, Elevation Capital, through its arm Elevation Capital FII Holdings Ltd, sold a little over 8.01 lakh shares, representing a 0.12 per cent stake in the fintech company, as per the data.",
       "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
+        "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/saif-elevation-cash-out-rs-2000-cr-from-paytm-in-another-round-of-stake-trimming/articleshow/136598153.cms"
     },
     {
       "id": "cat-3",
-      "title": "Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns",
-      "category": "Corporate",
-      "impact": "Medium",
+      "title": "NSE Social Stock Exchange raises Rs 50 crore for 19 projects",
+      "category": "SEBI Rules",
+      "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "Fibe, formerly EarlySalary, will launch its Rs 1,418 crore IPO on December 10, offering investors an exit opportunity. Early backers, including Chiratae Ventures and Eight Roads, stand to earn returns of up to 10 times.",
+      "summary": "The National Stock Exchange (NSE) has raised Rs 50 crore through its Social Stock Exchange (NSE-SSE) to support 19 projects, marking a milestone in fundraising for social impact initiatives.",
       "tickers": [
-        "NIFTY"
+        "NIFTY",
+        "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/fibe-ipo-chiratae-ventures-piramal-finance-among-investors-eyeing-big-returns/slideshow/136561022.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-social-stock-exchange-raises-rs-50-crore-for-19-projects/articleshow/136598110.cms"
     },
     {
       "id": "cat-4",
-      "title": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
-      "category": "Macro & RBI",
+      "title": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
+      "category": "SEBI Rules",
       "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock’s value. This decline follows a remarkable surge of over threefold since GQG's entry in August 20...",
+      "sentiment": "Mixed / Structural",
+      "summary": "The extension follows representations from merchant bankers highlighting challenges in implementing the SBU-related guidelines.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms"
     },
     {
       "id": "cat-5",
-      "title": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead",
-      "category": "Macro & RBI",
+      "title": "NSE to introduce F&amp;O contracts on seven individual securities from December 30",
+      "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "US Fed is likely to hike interest rates by 25 basis points on Wednesday, taking its benchmark rate to around 4.1%.",
+      "summary": "The National Stock Exchange (NSE) will introduce futures and options (F&amp;O) contracts on seven individual securities from December 30, 2026, subject to fulfilment of eligibility criteria under the December 2026 Quarter Sigma computation cycle.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms"
     },
     {
       "id": "cat-6",
-      "title": "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
-      "category": "Corporate",
-      "impact": "Medium",
+      "title": "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
+      "category": "Macro & RBI",
+      "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "Nomura expects the Nifty to reach 28,000 by the end of 2027, implying around 9% upside from current levels. The brokerage is bullish on 10 sectors, including banks, telecom, power, pharmaceuticals and IT services. Here is a look at its preferred sectors and to...",
+      "summary": "​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bulli...",
       "tickers": [
-        "NIFTY"
+        "LT"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-nomura-bullish-on-these-10-sectors-lists-top-picks/slideshow/136554362.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms"
     },
     {
       "id": "cat-7",
-      "title": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
-      "category": "Macro & RBI",
-      "impact": "High",
-      "sentiment": "Bearish",
-      "summary": "Nineteen Nifty Smallcap 250 stocks have reported rising profits for four consecutive quarters. Six companies with market capitalisations above Rs 30,000 crore lead the list.",
+      "title": "Blackstone puts $450 million worth of Mphasis shares on the block",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Mixed / Structural",
+      "summary": "Blackstone affiliate BCP Topco IX Pte Ltd is selling the shares, representing about 9% of Mphasis, at a floor price of  ₹2,390 apiece.",
       "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
+        "LT"
       ],
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms"
+      "source": "Livemint Markets",
+      "url": "https://www.livemint.com/market/stock-market-news/blackstone-puts-450-million-worth-of-mphasis-shares-on-the-block-11796826616654.html"
     },
     {
       "id": "cat-8",
-      "title": "​Nomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see?",
-      "category": "Global & Commodities",
+      "title": "Quadrant Future Tek shares rally 15% | What's driving the surge? Check stock returns and key details",
+      "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Bullish",
-      "summary": "Global brokerages see further gains for Indian equities in 2027, with Nifty targets ranging from 28,000 to 29,000. Here's what Nomura, Goldman Sachs, JPMorgan and others expect.",
+      "summary": "Quadrant Future Tek share price opened at  ₹401.80 and closed at  ₹472.05 per share on NSE today. The stock touched an intraday high of  ₹485 apiece on December 9.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nomura-goldman-sachs-jpmorgan-set-nifty-targets-for-2027-how-much-upside-do-they-see/slideshow/136549030.cms"
+      "source": "Livemint Markets",
+      "url": "https://www.livemint.com/market/stock-market-news/quadrant-future-tek-shares-rally-15-today-whats-driving-the-surge-check-stock-returns-and-key-details-11796829621304.html"
     }
   ],
   "stocks": [
@@ -220,100 +219,100 @@
       "symbol": "HCLTECH",
       "name": "HCL Technologies Ltd",
       "sector": "IT",
-      "ltp": 1555.0,
-      "change": 2.84,
+      "ltp": 1604.6,
+      "change": 3.19,
       "bias": "Bullish",
-      "note": "Prior range ₹1,485.20–₹1,558.80; watch 15-min ORB above ₹1,558.80 or below ₹1,485.20."
+      "note": "Prior range ₹1,540.20–₹1,604.80; watch 15-min ORB above ₹1,604.80 or below ₹1,540.20."
     },
     {
-      "id": "ULTRACEMCO",
-      "symbol": "ULTRACEMCO",
-      "name": "UltraTech Cement Ltd",
-      "sector": "Cement",
-      "ltp": 12307.0,
-      "change": 1.96,
+      "id": "INFY",
+      "symbol": "INFY",
+      "name": "Infosys Ltd",
+      "sector": "IT",
+      "ltp": 1252.8,
+      "change": 1.94,
       "bias": "Bullish",
-      "note": "Prior range ₹12,090.00–₹12,307.00; watch 15-min ORB above ₹12,307.00 or below ₹12,090.00."
-    },
-    {
-      "id": "AXISBANK",
-      "symbol": "AXISBANK",
-      "name": "Axis Bank Ltd",
-      "sector": "Banking",
-      "ltp": 1427.0,
-      "change": -1.86,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,427.00–₹1,457.20; watch 15-min ORB above ₹1,457.20 or below ₹1,427.00."
-    },
-    {
-      "id": "BHARTIARTL",
-      "symbol": "BHARTIARTL",
-      "name": "Bharti Airtel Ltd",
-      "sector": "Telecom",
-      "ltp": 2033.8,
-      "change": -1.03,
-      "bias": "Bearish",
-      "note": "Prior range ₹2,033.10–₹2,069.10; watch 15-min ORB above ₹2,069.10 or below ₹2,033.10."
+      "note": "Prior range ₹1,226.30–₹1,258.60; watch 15-min ORB above ₹1,258.60 or below ₹1,226.30."
     },
     {
       "id": "M&M",
       "symbol": "M&M",
       "name": "Mahindra & Mahindra",
       "sector": "Auto",
-      "ltp": 3403.2,
-      "change": 0.99,
-      "bias": "Bullish",
-      "note": "Prior range ₹3,355.00–₹3,440.00; watch 15-min ORB above ₹3,440.00 or below ₹3,355.00."
-    },
-    {
-      "id": "RELIANCE",
-      "symbol": "RELIANCE",
-      "name": "Reliance Industries Ltd",
-      "sector": "Energy",
-      "ltp": 1327.1,
-      "change": -0.89,
+      "ltp": 3366.0,
+      "change": -1.09,
       "bias": "Bearish",
-      "note": "Prior range ₹1,321.00–₹1,341.50; watch 15-min ORB above ₹1,341.50 or below ₹1,321.00."
+      "note": "Prior range ₹3,348.00–₹3,400.20; watch 15-min ORB above ₹3,400.20 or below ₹3,348.00."
     },
     {
-      "id": "ICICIBANK",
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank Ltd",
-      "sector": "Banking",
-      "ltp": 1666.5,
-      "change": 0.87,
+      "id": "TCS",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT",
+      "ltp": 2693.0,
+      "change": 0.97,
       "bias": "Bullish",
-      "note": "Prior range ₹1,660.10–₹1,681.60; watch 15-min ORB above ₹1,681.60 or below ₹1,660.10."
-    },
-    {
-      "id": "KOTAKBANK",
-      "symbol": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Banking",
-      "ltp": 518.8,
-      "change": -0.69,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹518.00–₹525.90; watch 15-min ORB above ₹525.90 or below ₹518.00."
-    },
-    {
-      "id": "DRREDDY",
-      "symbol": "DRREDDY",
-      "name": "Dr. Reddy's Laboratories",
-      "sector": "Pharma",
-      "ltp": 1446.8,
-      "change": 0.68,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹1,421.40–₹1,452.30; watch 15-min ORB above ₹1,452.30 or below ₹1,421.40."
+      "note": "Prior range ₹2,674.00–₹2,743.00; watch 15-min ORB above ₹2,743.00 or below ₹2,674.00."
     },
     {
       "id": "BAJFINANCE",
       "symbol": "BAJFINANCE",
       "name": "Bajaj Finance Ltd",
       "sector": "NBFC",
-      "ltp": 1080.5,
-      "change": -0.68,
+      "ltp": 1090.9,
+      "change": 0.96,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,080.00–₹1,097.10; watch 15-min ORB above ₹1,097.10 or below ₹1,080.00."
+    },
+    {
+      "id": "SUNPHARMA",
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Ind.",
+      "sector": "Pharma",
+      "ltp": 1937.1,
+      "change": 0.89,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,911.80–₹1,942.40; watch 15-min ORB above ₹1,942.40 or below ₹1,911.80."
+    },
+    {
+      "id": "SBIN",
+      "symbol": "SBIN",
+      "name": "State Bank of India",
+      "sector": "PSU Bank",
+      "ltp": 1132.5,
+      "change": 0.85,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,125.60–₹1,138.80; watch 15-min ORB above ₹1,138.80 or below ₹1,125.60."
+    },
+    {
+      "id": "AXISBANK",
+      "symbol": "AXISBANK",
+      "name": "Axis Bank Ltd",
+      "sector": "Banking",
+      "ltp": 1418.3,
+      "change": -0.61,
       "bias": "Catalyst Watch",
-      "note": "Prior range ₹1,072.20–₹1,112.90; watch 15-min ORB above ₹1,112.90 or below ₹1,072.20."
+      "note": "Prior range ₹1,414.70–₹1,442.80; watch 15-min ORB above ₹1,442.80 or below ₹1,414.70."
+    },
+    {
+      "id": "ULTRACEMCO",
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement Ltd",
+      "sector": "Cement",
+      "ltp": 12235.0,
+      "change": -0.59,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹12,062.00–₹12,277.00; watch 15-min ORB above ₹12,277.00 or below ₹12,062.00."
+    },
+    {
+      "id": "LT",
+      "symbol": "LT",
+      "name": "Larsen & Toubro Ltd",
+      "sector": "Infra",
+      "ltp": 4137.5,
+      "change": -0.54,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹4,120.00–₹4,212.00; watch 15-min ORB above ₹4,212.00 or below ₹4,120.00."
     }
   ]
 }
