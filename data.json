@@ -1,104 +1,104 @@
 {
-  "updatedAtIst": "09 Dec 2026, 21:58 IST",
-  "sessionDate": "Wednesday, 09 December 2026",
+  "updatedAtIst": "10 Dec 2026, 23:29 IST",
+  "sessionDate": "Thursday, 10 December 2026",
   "scenarioBadge": "YELLOW — Selective / Two-Way",
-  "niftyPivot": "25,948",
+  "niftyPivot": "25,811",
   "kpis": [
     {
       "label": "NIFTY 50",
-      "value": "25,963.35",
-      "delta": "+28.00 (+0.11%)",
-      "positive": true,
-      "sub": "Range 25,840.20–26,041.85"
+      "value": "25,719.45",
+      "delta": "-243.90 (-0.94%)",
+      "positive": false,
+      "sub": "Range 25,704.40–26,008.25"
     },
     {
       "label": "BSE SENSEX",
-      "value": "84,492.79",
-      "delta": "+85.85 (+0.10%)",
-      "positive": true,
-      "sub": "Range 84,222.16–84,925.69"
+      "value": "83,968.29",
+      "delta": "-544.16 (-0.64%)",
+      "positive": false,
+      "sub": "Range 83,792.71–84,804.73"
     },
     {
       "label": "BANK NIFTY",
-      "value": "64,295.95",
-      "delta": "+140.30 (+0.22%)",
-      "positive": true,
-      "sub": "Range 63,985.80–64,570.75"
+      "value": "63,869.55",
+      "delta": "-426.40 (-0.66%)",
+      "positive": false,
+      "sub": "Range 63,833.45–64,492.40"
     },
     {
       "label": "INDIA VIX",
-      "value": "14.43",
-      "delta": "+0.00 (+0.02%)",
+      "value": "14.52",
+      "delta": "+0.07 (+0.48%)",
       "positive": false,
-      "sub": "Range 13.69–14.78"
+      "sub": "Range 13.93–14.69"
     },
     {
       "label": "USD / INR",
-      "value": "₹92.43",
-      "delta": "-0.30 (-0.32%)",
-      "positive": true,
-      "sub": "Range ₹92.27–₹92.71"
+      "value": "₹92.66",
+      "delta": "+0.11 (+0.12%)",
+      "positive": false,
+      "sub": "Range ₹92.40–₹92.81"
     },
     {
       "label": "BRENT CRUDE",
-      "value": "$88.35",
-      "delta": "-2.40 (-2.64%)",
-      "positive": true,
-      "sub": "Range $87.87–$89.13"
+      "value": "$89.88",
+      "delta": "+0.18 (+0.20%)",
+      "positive": false,
+      "sub": "Range $88.93–$90.85"
     }
   ],
   "pivots": [
     {
       "label": "R3 Classic Pivot",
-      "level": "26,258",
+      "level": "26,221",
       "note": "Extreme upside resistance",
       "tone": "res"
     },
     {
       "label": "R2 Classic Pivot",
-      "level": "26,150",
+      "level": "26,115",
       "note": "Secondary resistance zone",
       "tone": "res"
     },
     {
       "label": "R1 Classic Pivot",
-      "level": "26,057",
+      "level": "25,917",
       "note": "Immediate upside hurdle",
       "tone": "res"
     },
     {
       "label": "Previous High",
-      "level": "26,042",
+      "level": "26,008",
       "note": "Prior session high",
       "tone": "res"
     },
     {
       "label": "NIFTY 50 Spot Close",
-      "level": "25,963.35",
+      "level": "25,719.45",
       "note": "Last recorded close",
       "tone": "spot"
     },
     {
       "label": "Classic Pivot (P)",
-      "level": "25,948",
+      "level": "25,811",
       "note": "Intraday bull/bear decision line",
       "tone": "pivot"
     },
     {
       "label": "S1 Classic Pivot",
-      "level": "25,855",
+      "level": "25,613",
       "note": "Immediate support zone",
       "tone": "sup"
     },
     {
       "label": "Previous Low",
-      "level": "25,840",
+      "level": "25,704",
       "note": "Prior session low",
       "tone": "sup"
     },
     {
       "label": "S2 Classic Pivot",
-      "level": "25,747",
+      "level": "25,507",
       "note": "Deep support band",
       "tone": "sup"
     }
@@ -106,213 +106,213 @@
   "catalysts": [
     {
       "id": "cat-1",
-      "title": "Market Trading Guide: Eternal, Ather among 4 stocks to buy on Thursday for healthy returns",
-      "category": "Macro & RBI",
-      "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bulli...",
-      "tickers": [
-        "LT"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-ather-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms"
-    },
-    {
-      "id": "cat-2",
-      "title": "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
+      "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
       "category": "Corporate",
       "impact": "Medium",
       "sentiment": "Mixed / Structural",
-      "summary": "In addition, Elevation Capital, through its arm Elevation Capital FII Holdings Ltd, sold a little over 8.01 lakh shares, representing a 0.12 per cent stake in the fintech company, as per the data.",
+      "summary": "AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand prompted an additional Rs 2,000 crore. Strong interest from both foreign and domest...",
+      "tickers": [
+        "NIFTY"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms"
+    },
+    {
+      "id": "cat-2",
+      "title": "SAT asks Sebi to share additional data sought by Jane Street",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Bearish",
+      "summary": "The Securities Appellate Tribunal has determined that the Securities and Exchange Board of India (Sebi) must furnish additional materials to Jane Street, the hedge fund. Jane Street claimed that crucial documents for its defence were withheld by Sebi, which pr...",
       "tickers": [
         "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/saif-elevation-cash-out-rs-2000-cr-from-paytm-in-another-round-of-stake-trimming/articleshow/136598153.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms"
     },
     {
       "id": "cat-3",
-      "title": "NSE Social Stock Exchange raises Rs 50 crore for 19 projects",
-      "category": "SEBI Rules",
+      "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
+      "category": "Macro & RBI",
       "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "The National Stock Exchange (NSE) has raised Rs 50 crore through its Social Stock Exchange (NSE-SSE) to support 19 projects, marking a milestone in fundraising for social impact initiatives.",
+      "sentiment": "Bullish",
+      "summary": "In the letter, Tata Sons specifies that on November 30, its board has voted to move ahead and comply with the RBI's norms on November 30, but added that the resolution is subject to the outcome of a suit filed in the Bombay High Court by two of the Tata Trusts...",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-social-stock-exchange-raises-rs-50-crore-for-19-projects/articleshow/136598110.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"
     },
     {
       "id": "cat-4",
-      "title": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
-      "category": "SEBI Rules",
+      "title": "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
+      "category": "Global & Commodities",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "The extension follows representations from merchant bankers highlighting challenges in implementing the SBU-related guidelines.",
+      "summary": "Julius Baer Wealth Advisors has announced the appointment of Aditya Mishra as the new Market Head and CEO for India, effective from March 1, 2027. With a robust background in wealth management and international private banking, Mishra is set to spearhead initi...",
       "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
+        "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms"
+      "url": "https://economictimes.indiatimes.com/markets/companies/julius-baer-appoints-aditya-mishra-as-designated-ceo-effective-march-1-2027/articleshow/136629502.cms"
     },
     {
       "id": "cat-5",
-      "title": "NSE to introduce F&amp;O contracts on seven individual securities from December 30",
+      "title": "Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals",
       "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "The National Stock Exchange (NSE) will introduce futures and options (F&amp;O) contracts on seven individual securities from December 30, 2026, subject to fulfilment of eligibility criteria under the December 2026 Quarter Sigma computation cycle.",
+      "summary": "Venture capital firms Sequoia Capital and Peak XV Partners on Thursday sold shares of Indian brokerage Groww worth 23.12 billion rupees ($249.23 million) via block deals, according to data from BSE.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms"
     },
     {
       "id": "cat-6",
-      "title": "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
-      "category": "Macro & RBI",
+      "title": "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
+      "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bulli...",
+      "summary": "In its consultation paper, the Securities and Exchange Board of India (Sebi) proposed replacing the existing two-category classification of ESG rating providers with a single-category framework and introducing standalone regulations for the sector.",
       "tickers": [
         "LT"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms"
     },
     {
       "id": "cat-7",
-      "title": "Blackstone puts $450 million worth of Mphasis shares on the block",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Mixed / Structural",
-      "summary": "Blackstone affiliate BCP Topco IX Pte Ltd is selling the shares, representing about 9% of Mphasis, at a floor price of  ₹2,390 apiece.",
-      "tickers": [
-        "LT"
-      ],
-      "source": "Livemint Markets",
-      "url": "https://www.livemint.com/market/stock-market-news/blackstone-puts-450-million-worth-of-mphasis-shares-on-the-block-11796826616654.html"
-    },
-    {
-      "id": "cat-8",
-      "title": "Quadrant Future Tek shares rally 15% | What's driving the surge? Check stock returns and key details",
-      "category": "SEBI Rules",
+      "title": "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views",
+      "category": "Macro & RBI",
       "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "Quadrant Future Tek share price opened at  ₹401.80 and closed at  ₹472.05 per share on NSE today. The stock touched an intraday high of  ₹485 apiece on December 9.",
+      "sentiment": "Mixed / Structural",
+      "summary": "Best Tata stock to buy: Tata Group stocks will remain in focus on Friday, December 11, ahead of the deadline for Tata Sons to submit its listing plan to the Reserve Bank of India (RBI).",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Livemint Markets",
-      "url": "https://www.livemint.com/market/stock-market-news/quadrant-future-tek-shares-rally-15-today-whats-driving-the-surge-check-stock-returns-and-key-details-11796829621304.html"
+      "url": "https://www.livemint.com/market/stock-market-news/best-tata-group-stock-to-buy-ahead-of-tata-sons-ipo-listing-plan-submission-deadline-on-december-11-experts-views-11796915039559.html"
+    },
+    {
+      "id": "cat-8",
+      "title": "Sebi plans standalone rules for ESG rating providers, eases eligibility norms",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Mixed / Structural",
+      "summary": "Sebi has proposed replacing the existing framework under the Credit Rating Agencies Regulations with a standalone regulatory regime for ESG rating providers",
+      "tickers": [
+        "NIFTY",
+        "BANKNIFTY"
+      ],
+      "source": "Livemint Markets",
+      "url": "https://www.livemint.com/market/sebi-plans-standalone-rules-for-esg-rating-providers-eases-eligibility-norms-11796910821469.html"
     }
   ],
   "stocks": [
+    {
+      "id": "RELIANCE",
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Ltd",
+      "sector": "Energy",
+      "ltp": 1278.8,
+      "change": -3.48,
+      "bias": "Bearish",
+      "note": "Prior range ₹1,275.00–₹1,323.50; watch 15-min ORB above ₹1,323.50 or below ₹1,275.00."
+    },
     {
       "id": "HCLTECH",
       "symbol": "HCLTECH",
       "name": "HCL Technologies Ltd",
       "sector": "IT",
-      "ltp": 1604.6,
-      "change": 3.19,
-      "bias": "Bullish",
-      "note": "Prior range ₹1,540.20–₹1,604.80; watch 15-min ORB above ₹1,604.80 or below ₹1,540.20."
+      "ltp": 1556.5,
+      "change": -3.0,
+      "bias": "Bearish",
+      "note": "Prior range ₹1,556.50–₹1,597.60; watch 15-min ORB above ₹1,597.60 or below ₹1,556.50."
     },
     {
       "id": "INFY",
       "symbol": "INFY",
       "name": "Infosys Ltd",
       "sector": "IT",
-      "ltp": 1252.8,
-      "change": 1.94,
-      "bias": "Bullish",
-      "note": "Prior range ₹1,226.30–₹1,258.60; watch 15-min ORB above ₹1,258.60 or below ₹1,226.30."
-    },
-    {
-      "id": "M&M",
-      "symbol": "M&M",
-      "name": "Mahindra & Mahindra",
-      "sector": "Auto",
-      "ltp": 3366.0,
-      "change": -1.09,
+      "ltp": 1228.0,
+      "change": -1.98,
       "bias": "Bearish",
-      "note": "Prior range ₹3,348.00–₹3,400.20; watch 15-min ORB above ₹3,400.20 or below ₹3,348.00."
+      "note": "Prior range ₹1,222.20–₹1,238.90; watch 15-min ORB above ₹1,238.90 or below ₹1,222.20."
     },
     {
-      "id": "TCS",
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services",
-      "sector": "IT",
-      "ltp": 2693.0,
-      "change": 0.97,
-      "bias": "Bullish",
-      "note": "Prior range ₹2,674.00–₹2,743.00; watch 15-min ORB above ₹2,743.00 or below ₹2,674.00."
+      "id": "DRREDDY",
+      "symbol": "DRREDDY",
+      "name": "Dr. Reddy's Laboratories",
+      "sector": "Pharma",
+      "ltp": 1417.0,
+      "change": -1.87,
+      "bias": "Bearish",
+      "note": "Prior range ₹1,413.50–₹1,450.00; watch 15-min ORB above ₹1,450.00 or below ₹1,413.50."
+    },
+    {
+      "id": "KOTAKBANK",
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Banking",
+      "ltp": 510.0,
+      "change": -1.68,
+      "bias": "Bearish",
+      "note": "Prior range ₹509.25–₹518.50; watch 15-min ORB above ₹518.50 or below ₹509.25."
     },
     {
       "id": "BAJFINANCE",
       "symbol": "BAJFINANCE",
       "name": "Bajaj Finance Ltd",
       "sector": "NBFC",
-      "ltp": 1090.9,
-      "change": 0.96,
-      "bias": "Bullish",
-      "note": "Prior range ₹1,080.00–₹1,097.10; watch 15-min ORB above ₹1,097.10 or below ₹1,080.00."
+      "ltp": 1073.4,
+      "change": -1.6,
+      "bias": "Bearish",
+      "note": "Prior range ₹1,073.40–₹1,099.50; watch 15-min ORB above ₹1,099.50 or below ₹1,073.40."
     },
     {
-      "id": "SUNPHARMA",
-      "symbol": "SUNPHARMA",
-      "name": "Sun Pharmaceutical Ind.",
-      "sector": "Pharma",
-      "ltp": 1937.1,
-      "change": 0.89,
-      "bias": "Bullish",
-      "note": "Prior range ₹1,911.80–₹1,942.40; watch 15-min ORB above ₹1,942.40 or below ₹1,911.80."
+      "id": "BHARTIARTL",
+      "symbol": "BHARTIARTL",
+      "name": "Bharti Airtel Ltd",
+      "sector": "Telecom",
+      "ltp": 2000.0,
+      "change": -1.52,
+      "bias": "Bearish",
+      "note": "Prior range ₹1,988.20–₹2,038.00; watch 15-min ORB above ₹2,038.00 or below ₹1,988.20."
     },
     {
-      "id": "SBIN",
-      "symbol": "SBIN",
-      "name": "State Bank of India",
-      "sector": "PSU Bank",
-      "ltp": 1132.5,
-      "change": 0.85,
-      "bias": "Bullish",
-      "note": "Prior range ₹1,125.60–₹1,138.80; watch 15-min ORB above ₹1,138.80 or below ₹1,125.60."
+      "id": "TECHM",
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Ltd",
+      "sector": "IT",
+      "ltp": 947.8,
+      "change": -1.5,
+      "bias": "Bearish",
+      "note": "Prior range ₹942.30–₹961.70; watch 15-min ORB above ₹961.70 or below ₹942.30."
     },
     {
-      "id": "AXISBANK",
-      "symbol": "AXISBANK",
-      "name": "Axis Bank Ltd",
+      "id": "TRENT",
+      "symbol": "TRENT",
+      "name": "Trent Ltd",
+      "sector": "Consumer",
+      "ltp": 3245.7,
+      "change": -1.5,
+      "bias": "Bearish",
+      "note": "Prior range ₹3,211.70–₹3,293.70; watch 15-min ORB above ₹3,293.70 or below ₹3,211.70."
+    },
+    {
+      "id": "HDFCBANK",
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank Ltd",
       "sector": "Banking",
-      "ltp": 1418.3,
-      "change": -0.61,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹1,414.70–₹1,442.80; watch 15-min ORB above ₹1,442.80 or below ₹1,414.70."
-    },
-    {
-      "id": "ULTRACEMCO",
-      "symbol": "ULTRACEMCO",
-      "name": "UltraTech Cement Ltd",
-      "sector": "Cement",
-      "ltp": 12235.0,
-      "change": -0.59,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹12,062.00–₹12,277.00; watch 15-min ORB above ₹12,277.00 or below ₹12,062.00."
-    },
-    {
-      "id": "LT",
-      "symbol": "LT",
-      "name": "Larsen & Toubro Ltd",
-      "sector": "Infra",
-      "ltp": 4137.5,
-      "change": -0.54,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹4,120.00–₹4,212.00; watch 15-min ORB above ₹4,212.00 or below ₹4,120.00."
+      "ltp": 854.0,
+      "change": -1.44,
+      "bias": "Bearish",
+      "note": "Prior range ₹854.00–₹869.05; watch 15-min ORB above ₹869.05 or below ₹854.00."
     }
   ]
 }
