@@ -1,6 +1,6 @@
 {
-  "updatedAtIst": "10 Dec 2026, 23:29 IST",
-  "sessionDate": "Thursday, 10 December 2026",
+  "updatedAtIst": "12 Dec 2026, 00:53 IST",
+  "sessionDate": "Saturday, 12 December 2026",
   "scenarioBadge": "YELLOW — Selective / Two-Way",
   "niftyPivot": "25,811",
   "kpis": [
@@ -13,8 +13,8 @@
     },
     {
       "label": "BSE SENSEX",
-      "value": "83,968.29",
-      "delta": "-544.16 (-0.64%)",
+      "value": "83,839.77",
+      "delta": "-672.68 (-0.80%)",
       "positive": false,
       "sub": "Range 83,792.71–84,804.73"
     },
@@ -34,17 +34,17 @@
     },
     {
       "label": "USD / INR",
-      "value": "₹92.66",
-      "delta": "+0.11 (+0.12%)",
-      "positive": false,
-      "sub": "Range ₹92.40–₹92.81"
+      "value": "₹92.32",
+      "delta": "-0.18 (-0.19%)",
+      "positive": true,
+      "sub": "Range ₹92.24–₹92.81"
     },
     {
       "label": "BRENT CRUDE",
-      "value": "$89.88",
-      "delta": "+0.18 (+0.20%)",
-      "positive": false,
-      "sub": "Range $88.93–$90.85"
+      "value": "$83.23",
+      "delta": "-6.95 (-7.71%)",
+      "positive": true,
+      "sub": "Range $82.02–$87.62"
     }
   ],
   "pivots": [
@@ -106,111 +106,110 @@
   "catalysts": [
     {
       "id": "cat-1",
-      "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+      "title": "Four takeaways from all-night stock market’s first week",
       "category": "Corporate",
       "impact": "Medium",
       "sentiment": "Mixed / Structural",
-      "summary": "AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand prompted an additional Rs 2,000 crore. Strong interest from both foreign and domest...",
+      "summary": "Major U.S. exchanges have launched overnight stock trading, giving Asian investors and retail traders more flexibility. In its first week, activity centered on technology shares, AI funds, leveraged products and low-priced stocks. Average overnight turnover re...",
       "tickers": [
         "NIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms"
     },
     {
       "id": "cat-2",
-      "title": "SAT asks Sebi to share additional data sought by Jane Street",
-      "category": "SEBI Rules",
-      "impact": "High",
-      "sentiment": "Bearish",
-      "summary": "The Securities Appellate Tribunal has determined that the Securities and Exchange Board of India (Sebi) must furnish additional materials to Jane Street, the hedge fund. Jane Street claimed that crucial documents for its defence were withheld by Sebi, which pr...",
+      "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Mixed / Structural",
+      "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities.",
       "tickers": [
-        "LT"
+        "NIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms"
     },
     {
       "id": "cat-3",
-      "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
-      "category": "Macro & RBI",
-      "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "In the letter, Tata Sons specifies that on November 30, its board has voted to move ahead and comply with the RBI's norms on November 30, but added that the resolution is subject to the outcome of a suit filed in the Bombay High Court by two of the Tata Trusts...",
+      "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Mixed / Structural",
+      "summary": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRHP in the coming months, with Share India Capital Services an...",
       "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
+        "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms"
     },
     {
       "id": "cat-4",
-      "title": "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
+      "title": "US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off",
       "category": "Global & Commodities",
       "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "Julius Baer Wealth Advisors has announced the appointment of Aditya Mishra as the new Market Head and CEO for India, effective from March 1, 2027. With a robust background in wealth management and international private banking, Mishra is set to spearhead initi...",
+      "sentiment": "Bullish",
+      "summary": "US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off",
       "tickers": [
         "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/companies/julius-baer-appoints-aditya-mishra-as-designated-ceo-effective-march-1-2027/articleshow/136629502.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms"
     },
     {
       "id": "cat-5",
-      "title": "Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals",
-      "category": "SEBI Rules",
+      "title": "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm",
+      "category": "Global & Commodities",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "Venture capital firms Sequoia Capital and Peak XV Partners on Thursday sold shares of Indian brokerage Groww worth 23.12 billion rupees ($249.23 million) via block deals, according to data from BSE.",
+      "summary": "Singapore-based cloud computing firm Megaspeed is under investigation over the alleged diversion of restricted Nvidia AI chips to China. The US has indicted Chinese businessman Shuwei Shao, accusing him of helping procure servers and arrange shipments.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-chip-smuggling-probe-puts-megaspeed-in-spotlight-5-things-to-know-about-the-singapore-firm/slideshow/136655665.cms"
     },
     {
       "id": "cat-6",
-      "title": "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
+      "title": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
       "category": "SEBI Rules",
       "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "In its consultation paper, the Securities and Exchange Board of India (Sebi) proposed replacing the existing two-category classification of ESG rating providers with a single-category framework and introducing standalone regulations for the sector.",
+      "sentiment": "Bullish",
+      "summary": "Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52-week highs on Friday as the Sensex rallied 765 points to close at 84,605, reflecting strong buying interest.",
       "tickers": [
-        "LT"
+        "NIFTY",
+        "BANKNIFTY"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms"
     },
     {
       "id": "cat-7",
-      "title": "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views",
-      "category": "Macro & RBI",
-      "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "Best Tata stock to buy: Tata Group stocks will remain in focus on Friday, December 11, ahead of the deadline for Tata Sons to submit its listing plan to the Reserve Bank of India (RBI).",
-      "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
-      ],
-      "source": "Livemint Markets",
-      "url": "https://www.livemint.com/market/stock-market-news/best-tata-group-stock-to-buy-ahead-of-tata-sons-ipo-listing-plan-submission-deadline-on-december-11-experts-views-11796915039559.html"
-    },
-    {
-      "id": "cat-8",
-      "title": "Sebi plans standalone rules for ESG rating providers, eases eligibility norms",
+      "title": "SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?",
       "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "Sebi has proposed replacing the existing framework under the Credit Rating Agencies Regulations with a standalone regulatory regime for ESG rating providers",
+      "summary": "BSE has suspended trading in SpiceJet shares, leaving over 4.3 lakh shareholders unable to sell through regular exchange channels. Here's what happens to their demat holdings and what lies ahead.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
-      "source": "Livemint Markets",
-      "url": "https://www.livemint.com/market/sebi-plans-standalone-rules-for-esg-rating-providers-eases-eligibility-norms-11796910821469.html"
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms"
+    },
+    {
+      "id": "cat-8",
+      "title": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Mixed / Structural",
+      "summary": "Ten Nifty stocks, including Tata Motors PV, Jio Financial Services, ITC, Infosys and HDFC Bank, have emerged as the benchmark's biggest laggards in 2026, declining up to 30%.",
+      "tickers": [
+        "INFY"
+      ],
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms"
     }
   ],
   "stocks": [
@@ -219,100 +218,100 @@
       "symbol": "RELIANCE",
       "name": "Reliance Industries Ltd",
       "sector": "Energy",
-      "ltp": 1278.8,
-      "change": -3.48,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,275.00–₹1,323.50; watch 15-min ORB above ₹1,323.50 or below ₹1,275.00."
-    },
-    {
-      "id": "HCLTECH",
-      "symbol": "HCLTECH",
-      "name": "HCL Technologies Ltd",
-      "sector": "IT",
-      "ltp": 1556.5,
-      "change": -3.0,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,556.50–₹1,597.60; watch 15-min ORB above ₹1,597.60 or below ₹1,556.50."
-    },
-    {
-      "id": "INFY",
-      "symbol": "INFY",
-      "name": "Infosys Ltd",
-      "sector": "IT",
-      "ltp": 1228.0,
-      "change": -1.98,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,222.20–₹1,238.90; watch 15-min ORB above ₹1,238.90 or below ₹1,222.20."
-    },
-    {
-      "id": "DRREDDY",
-      "symbol": "DRREDDY",
-      "name": "Dr. Reddy's Laboratories",
-      "sector": "Pharma",
-      "ltp": 1417.0,
-      "change": -1.87,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,413.50–₹1,450.00; watch 15-min ORB above ₹1,450.00 or below ₹1,413.50."
-    },
-    {
-      "id": "KOTAKBANK",
-      "symbol": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Banking",
-      "ltp": 510.0,
-      "change": -1.68,
-      "bias": "Bearish",
-      "note": "Prior range ₹509.25–₹518.50; watch 15-min ORB above ₹518.50 or below ₹509.25."
-    },
-    {
-      "id": "BAJFINANCE",
-      "symbol": "BAJFINANCE",
-      "name": "Bajaj Finance Ltd",
-      "sector": "NBFC",
-      "ltp": 1073.4,
-      "change": -1.6,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,073.40–₹1,099.50; watch 15-min ORB above ₹1,099.50 or below ₹1,073.40."
-    },
-    {
-      "id": "BHARTIARTL",
-      "symbol": "BHARTIARTL",
-      "name": "Bharti Airtel Ltd",
-      "sector": "Telecom",
-      "ltp": 2000.0,
-      "change": -1.52,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,988.20–₹2,038.00; watch 15-min ORB above ₹2,038.00 or below ₹1,988.20."
-    },
-    {
-      "id": "TECHM",
-      "symbol": "TECHM",
-      "name": "Tech Mahindra Ltd",
-      "sector": "IT",
-      "ltp": 947.8,
-      "change": -1.5,
-      "bias": "Bearish",
-      "note": "Prior range ₹942.30–₹961.70; watch 15-min ORB above ₹961.70 or below ₹942.30."
-    },
-    {
-      "id": "TRENT",
-      "symbol": "TRENT",
-      "name": "Trent Ltd",
-      "sector": "Consumer",
-      "ltp": 3245.7,
-      "change": -1.5,
-      "bias": "Bearish",
-      "note": "Prior range ₹3,211.70–₹3,293.70; watch 15-min ORB above ₹3,293.70 or below ₹3,211.70."
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
     },
     {
       "id": "HDFCBANK",
       "symbol": "HDFCBANK",
       "name": "HDFC Bank Ltd",
       "sector": "Banking",
-      "ltp": 854.0,
-      "change": -1.44,
-      "bias": "Bearish",
-      "note": "Prior range ₹854.00–₹869.05; watch 15-min ORB above ₹869.05 or below ₹854.00."
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
+    },
+    {
+      "id": "ICICIBANK",
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Ltd",
+      "sector": "Banking",
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
+    },
+    {
+      "id": "AXISBANK",
+      "symbol": "AXISBANK",
+      "name": "Axis Bank Ltd",
+      "sector": "Banking",
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
+    },
+    {
+      "id": "KOTAKBANK",
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Banking",
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
+    },
+    {
+      "id": "SBIN",
+      "symbol": "SBIN",
+      "name": "State Bank of India",
+      "sector": "PSU Bank",
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
+    },
+    {
+      "id": "INFY",
+      "symbol": "INFY",
+      "name": "Infosys Ltd",
+      "sector": "IT",
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
+    },
+    {
+      "id": "TCS",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT",
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
+    },
+    {
+      "id": "HCLTECH",
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies Ltd",
+      "sector": "IT",
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
+    },
+    {
+      "id": "TECHM",
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Ltd",
+      "sector": "IT",
+      "ltp": NaN,
+      "change": NaN,
+      "bias": "Catalyst Watch",
+      "note": "Prior range ₹nan–₹nan; watch 15-min ORB above ₹nan or below ₹nan."
     }
   ]
 }
