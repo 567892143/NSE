@@ -1,104 +1,104 @@
 {
-  "updatedAtIst": "12 Dec 2026, 00:53 IST",
-  "sessionDate": "Saturday, 12 December 2026",
-  "scenarioBadge": "YELLOW — Selective / Two-Way",
-  "niftyPivot": "25,811",
+  "updatedAtIst": "15 Dec 2026, 00:29 IST",
+  "sessionDate": "Tuesday, 15 December 2026",
+  "scenarioBadge": "GREEN — Trend Follow-Through",
+  "niftyPivot": "25,809",
   "kpis": [
     {
       "label": "NIFTY 50",
-      "value": "25,719.45",
-      "delta": "-243.90 (-0.94%)",
-      "positive": false,
-      "sub": "Range 25,704.40–26,008.25"
+      "value": "25,921.80",
+      "delta": "+202.35 (+0.79%)",
+      "positive": true,
+      "sub": "Range 25,549.90–25,953.90"
     },
     {
       "label": "BSE SENSEX",
-      "value": "83,839.77",
-      "delta": "-672.68 (-0.80%)",
-      "positive": false,
-      "sub": "Range 83,792.71–84,804.73"
+      "value": "84,605.19",
+      "delta": "+765.41 (+0.91%)",
+      "positive": true,
+      "sub": "Range 83,317.45–84,708.39"
     },
     {
       "label": "BANK NIFTY",
-      "value": "63,869.55",
-      "delta": "-426.40 (-0.66%)",
-      "positive": false,
-      "sub": "Range 63,833.45–64,492.40"
+      "value": "64,552.90",
+      "delta": "+683.35 (+1.07%)",
+      "positive": true,
+      "sub": "Range 63,439.95–64,639.85"
     },
     {
       "label": "INDIA VIX",
-      "value": "14.52",
-      "delta": "+0.07 (+0.48%)",
+      "value": "14.85",
+      "delta": "+0.33 (+2.27%)",
       "positive": false,
-      "sub": "Range 13.93–14.69"
+      "sub": "Range 14.02–15.39"
     },
     {
       "label": "USD / INR",
-      "value": "₹92.32",
-      "delta": "-0.18 (-0.19%)",
+      "value": "₹92.17",
+      "delta": "-0.58 (-0.62%)",
       "positive": true,
-      "sub": "Range ₹92.24–₹92.81"
+      "sub": "Range ₹91.98–₹92.43"
     },
     {
       "label": "BRENT CRUDE",
-      "value": "$83.23",
-      "delta": "-6.95 (-7.71%)",
-      "positive": true,
-      "sub": "Range $82.02–$87.62"
+      "value": "$85.39",
+      "delta": "+0.62 (+0.73%)",
+      "positive": false,
+      "sub": "Range $82.59–$84.45"
     }
   ],
   "pivots": [
     {
       "label": "R3 Classic Pivot",
-      "level": "26,221",
+      "level": "26,471",
       "note": "Extreme upside resistance",
       "tone": "res"
     },
     {
       "label": "R2 Classic Pivot",
-      "level": "26,115",
+      "level": "26,213",
       "note": "Secondary resistance zone",
       "tone": "res"
     },
     {
       "label": "R1 Classic Pivot",
-      "level": "25,917",
+      "level": "26,067",
       "note": "Immediate upside hurdle",
       "tone": "res"
     },
     {
       "label": "Previous High",
-      "level": "26,008",
+      "level": "25,954",
       "note": "Prior session high",
       "tone": "res"
     },
     {
       "label": "NIFTY 50 Spot Close",
-      "level": "25,719.45",
+      "level": "25,921.80",
       "note": "Last recorded close",
       "tone": "spot"
     },
     {
       "label": "Classic Pivot (P)",
-      "level": "25,811",
+      "level": "25,809",
       "note": "Intraday bull/bear decision line",
       "tone": "pivot"
     },
     {
       "label": "S1 Classic Pivot",
-      "level": "25,613",
+      "level": "25,663",
       "note": "Immediate support zone",
       "tone": "sup"
     },
     {
       "label": "Previous Low",
-      "level": "25,704",
+      "level": "25,550",
       "note": "Prior session low",
       "tone": "sup"
     },
     {
       "label": "S2 Classic Pivot",
-      "level": "25,507",
+      "level": "25,405",
       "note": "Deep support band",
       "tone": "sup"
     }
@@ -106,110 +106,110 @@
   "catalysts": [
     {
       "id": "cat-1",
-      "title": "Four takeaways from all-night stock market’s first week",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Mixed / Structural",
-      "summary": "Major U.S. exchanges have launched overnight stock trading, giving Asian investors and retail traders more flexibility. In its first week, activity centered on technology shares, AI funds, leveraged products and low-priced stocks. Average overnight turnover re...",
+      "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
+      "category": "Global & Commodities",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated bullish coverage on Anthropic, setting price targets between $148 and $175. Analysts cited enterprise AI demand and technological strengths, while warning about infrastructure cost...",
       "tickers": [
-        "NIFTY"
+        "NIFTY",
+        "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms"
     },
     {
       "id": "cat-2",
-      "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Mixed / Structural",
-      "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities.",
+      "title": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "Wall Street's main indexes climbed on Monday as technology and semiconductor shares rebounded from last week's declines. Investors revisited concerns over AI spending and financing ahead of results from Micron and Oracle. Tesla, Amazon, Alphabet, Micron and Br...",
       "tickers": [
-        "NIFTY"
+        "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms"
     },
     {
       "id": "cat-3",
-      "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Mixed / Structural",
-      "summary": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRHP in the coming months, with Share India Capital Services an...",
+      "title": "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
+      "category": "Global & Commodities",
+      "impact": "High",
+      "sentiment": "Bearish",
+      "summary": "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
       "tickers": [
         "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms"
     },
     {
       "id": "cat-4",
-      "title": "US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off",
-      "category": "Global & Commodities",
+      "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+      "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Bullish",
-      "summary": "US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off",
+      "summary": "SEBI is not prioritising longer equity-market hours, citing ecosystem costs and operational demands for participants. Longer sessions could help investors track global markets, but benefits must be weighed against expenses. Sources warned that extended hours c...",
       "tickers": [
         "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms"
     },
     {
       "id": "cat-5",
-      "title": "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm",
-      "category": "Global & Commodities",
-      "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "Singapore-based cloud computing firm Megaspeed is under investigation over the alleged diversion of restricted Nvidia AI chips to China. The US has indicted Chinese businessman Shuwei Shao, accusing him of helping procure servers and arrange shipments.",
-      "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-chip-smuggling-probe-puts-megaspeed-in-spotlight-5-things-to-know-about-the-singapore-firm/slideshow/136655665.cms"
-    },
-    {
-      "id": "cat-6",
-      "title": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
+      "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
       "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Bullish",
-      "summary": "Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52-week highs on Friday as the Sensex rallied 765 points to close at 84,605, reflecting strong buying interest.",
+      "summary": "Sebi is exploring a pre-IPO trading platform that would complement, not replace, public listings. It is assessing models, including multiple platforms, and expects public consultation after finalizing its framework. The system could make trading transparent du...",
+      "tickers": [
+        "LT"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms"
+    },
+    {
+      "id": "cat-6",
+      "title": "PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "Thirteen BSE 500 stocks touched fresh 52-week lows on Monday despite the Sensex closing marginally lower. India Cements, Inox Wind, Kaynes Technology and PI Industries were among the biggest recent losers, declining sharply over the past month.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/pi-industries-among-13-stocks-that-hit-52-week-low-and-slipped-up-to-22-in-a-month/slideshow/136728836.cms"
     },
     {
       "id": "cat-7",
-      "title": "SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?",
-      "category": "SEBI Rules",
+      "title": "Bharat Forge, Eternal among the latest stock holdings of Government of Singapore. Check the full list",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Mixed / Structural",
+      "summary": "The Government of Singapore holds stakes in 36 Indian stocks worth over Rs 1.48 lakh crore. Bharat Forge, Eternal and Info Edge are among its latest holdings.",
+      "tickers": [
+        "NIFTY"
+      ],
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bharat-forge-eternal-among-the-latest-stock-holdings-of-government-of-singapore-check-the-full-list/slideshow/136727675.cms"
+    },
+    {
+      "id": "cat-8",
+      "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
+      "category": "Macro & RBI",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "BSE has suspended trading in SpiceJet shares, leaving over 4.3 lakh shareholders unable to sell through regular exchange channels. Here's what happens to their demat holdings and what lies ahead.",
+      "summary": "Gold's 2027 outlook hinges on interest rates, the US dollar, geopolitical risks and central bank buying. The World Gold Council outlines potential bull and bear scenarios.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms"
-    },
-    {
-      "id": "cat-8",
-      "title": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Mixed / Structural",
-      "summary": "Ten Nifty stocks, including Tata Motors PV, Jio Financial Services, ITC, Infosys and HDFC Bank, have emerged as the benchmark's biggest laggards in 2026, declining up to 30%.",
-      "tickers": [
-        "INFY"
-      ],
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms"
     }
   ],
   "stocks": [
