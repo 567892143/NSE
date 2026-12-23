@@ -1,104 +1,104 @@
 {
-  "updatedAtIst": "22 Dec 2026, 15:33 IST",
-  "sessionDate": "Tuesday, 22 December 2026",
+  "updatedAtIst": "23 Dec 2026, 15:21 IST",
+  "sessionDate": "Wednesday, 23 December 2026",
   "scenarioBadge": "YELLOW — Selective / Two-Way",
-  "niftyPivot": "25,435",
+  "niftyPivot": "25,425",
   "kpis": [
     {
       "label": "NIFTY 50",
-      "value": "25,446.30",
-      "delta": "-116.25 (-0.45%)",
+      "value": "25,445.60",
+      "delta": "-116.95 (-0.46%)",
       "positive": false,
-      "sub": "Range 25,247.85–25,609.55"
+      "sub": "Range 25,312.40–25,517.40"
     },
     {
       "label": "BSE SENSEX",
-      "value": "83,277.82",
-      "delta": "+0.00 (+0.00%)",
-      "positive": true,
-      "sub": "Range 82,152.71–83,375.72"
+      "value": "82,812.56",
+      "delta": "-465.26 (-0.56%)",
+      "positive": false,
+      "sub": "Range 82,347.31–83,070.55"
     },
     {
       "label": "BANK NIFTY",
-      "value": "62,706.50",
-      "delta": "-200.45 (-0.32%)",
+      "value": "62,817.20",
+      "delta": "-89.75 (-0.14%)",
       "positive": false,
-      "sub": "Range 61,822.90–63,053.55"
+      "sub": "Range 62,251.20–63,028.00"
     },
     {
       "label": "INDIA VIX",
-      "value": "13.38",
-      "delta": "-0.24 (-1.74%)",
+      "value": "13.12",
+      "delta": "-0.50 (-3.65%)",
       "positive": true,
-      "sub": "Range 13.21–13.90"
+      "sub": "Range 12.98–13.61"
     },
     {
       "label": "USD / INR",
-      "value": "₹92.78",
-      "delta": "+0.48 (+0.52%)",
+      "value": "₹92.81",
+      "delta": "+0.43 (+0.46%)",
       "positive": false,
-      "sub": "Range ₹92.36–₹92.79"
+      "sub": "Range ₹92.76–₹93.01"
     },
     {
       "label": "BRENT CRUDE",
-      "value": "$89.58",
-      "delta": "-1.03 (-1.14%)",
+      "value": "$88.52",
+      "delta": "-5.38 (-5.73%)",
       "positive": true,
-      "sub": "Range $88.13–$89.61"
+      "sub": "Range $88.41–$91.48"
     }
   ],
   "pivots": [
     {
       "label": "R3 Classic Pivot",
-      "level": "25,983",
+      "level": "25,743",
       "note": "Extreme upside resistance",
       "tone": "res"
     },
     {
       "label": "R2 Classic Pivot",
-      "level": "25,796",
+      "level": "25,630",
       "note": "Secondary resistance zone",
       "tone": "res"
     },
     {
       "label": "R1 Classic Pivot",
-      "level": "25,621",
+      "level": "25,538",
       "note": "Immediate upside hurdle",
       "tone": "res"
     },
     {
       "label": "Previous High",
-      "level": "25,610",
+      "level": "25,517",
       "note": "Prior session high",
       "tone": "res"
     },
     {
       "label": "NIFTY 50 Spot Close",
-      "level": "25,446.30",
+      "level": "25,445.60",
       "note": "Last recorded close",
       "tone": "spot"
     },
     {
       "label": "Classic Pivot (P)",
-      "level": "25,435",
+      "level": "25,425",
       "note": "Intraday bull/bear decision line",
       "tone": "pivot"
     },
     {
       "label": "S1 Classic Pivot",
-      "level": "25,260",
+      "level": "25,333",
       "note": "Immediate support zone",
       "tone": "sup"
     },
     {
       "label": "Previous Low",
-      "level": "25,248",
+      "level": "25,312",
       "note": "Prior session low",
       "tone": "sup"
     },
     {
       "label": "S2 Classic Pivot",
-      "level": "25,073",
+      "level": "25,220",
       "note": "Deep support band",
       "tone": "sup"
     }
@@ -106,102 +106,103 @@
   "catalysts": [
     {
       "id": "cat-1",
-      "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Bullish",
-      "summary": "Acko's proposed IPO comprises a fresh issue of shares worth Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders, according to the draft papers",
+      "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+      "category": "Global & Commodities",
+      "impact": "High",
+      "sentiment": "Mixed / Structural",
+      "summary": "Indian sectors witnessed significant fund outflows in 2026, led by oil and gas, FMCG, automobiles and power. Financial services and telecom also recorded withdrawals, highlighting shifting investor allocation across sectors.",
       "tickers": [
-        "NIFTY"
+        "NIFTY",
+        "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms"
     },
     {
       "id": "cat-2",
-      "title": "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
-      "category": "Corporate",
-      "impact": "Medium",
+      "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
+      "category": "Global & Commodities",
+      "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "Religare Broking has named 10 stock picks for 2027, with upside of up to 28% from Monday's close. The brokerage expects the next phase of growth to reward businesses with sustainable earnings.",
+      "summary": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
       "tickers": [
-        "NIFTY"
+        "NIFTY",
+        "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/religare-picks-hal-among-10-names-for-its-2027-portfolio-do-you-own-any/slideshow/136945098.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms"
     },
     {
       "id": "cat-3",
-      "title": "India bonds find footing after supply fears trigger selloff",
-      "category": "Macro & RBI",
+      "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+      "category": "Global & Commodities",
       "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "Indian government bonds steadied on Tuesday after fiscal concerns drove a selloff in the previous session, though investors remained wary of further borrowing. The government sought parliamentary approval for 1.1 trillion rupees in additional spending before t...",
+      "sentiment": "Mixed / Structural",
+      "summary": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms"
     },
     {
       "id": "cat-4",
-      "title": "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game",
-      "category": "Global & Commodities",
+      "title": "MP Materials stock surges 13%: What's driving the rally?",
+      "category": "Macro & RBI",
       "impact": "High",
       "sentiment": "Bullish",
-      "summary": "Google's Gemini Helium scores 55 on Artificial Analysis' Intelligence Index, matching Anthropic's Claude Opus 5.5. However, the cost per task is just $3.80, compared with $11.99 for Claude.",
+      "summary": "MP Materials shares surged on US-China trade tensions, rare-earth supply concerns, Pentagon price support, and strong production growth, boosting investor confidence in its strategic importance.",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms"
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms"
     },
     {
       "id": "cat-5",
-      "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade",
-      "category": "SEBI Rules",
-      "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "The rupee fell 14 paise to 92.54 against the dollar on Tuesday as equities weakened, the dollar strengthened and oil remained near USD 90 a barrel. The dollar index reached 106.27 ahead of US PCE data due before Wednesday. Brent traded at USD 90.23 amid tanker...",
-      "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms"
-    },
-    {
-      "id": "cat-6",
-      "title": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
+      "title": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
       "category": "Corporate",
       "impact": "Medium",
-      "sentiment": "Mixed / Structural",
-      "summary": "The Nifty IT index faced its worst year since the global financial crisis before recovering in the first and second quarters of FY27",
-      "tickers": [
-        "INFY",
-        "LT"
-      ],
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms"
-    },
-    {
-      "id": "cat-7",
-      "title": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Bullish",
-      "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price.",
+      "sentiment": "Bearish",
+      "summary": "Shares of Indian solar module makers have come under heavy selling pressure on falling module prices, oversupply in domestic manufacturing and the government's pause on fresh PM Surya Ghar applications.",
       "tickers": [
         "NIFTY"
       ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms"
+    },
+    {
+      "id": "cat-6",
+      "title": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Mixed / Structural",
+      "summary": "Sharekhan expects 10–12% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, urbanisation and premiumisation. Large-cap favourites include...",
+      "tickers": [
+        "ICICIBANK",
+        "BHARTIARTL"
+      ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/titagarh-rail-systems-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136938641.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms"
+    },
+    {
+      "id": "cat-7",
+      "title": "Multibagger stocks: Sensex, Nifty down 3% but these 10 stocks rallied up to 430% in 2026. Do you own any?",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "Despite a three percent decline in the Sensex and Nifty in 2026, several listed companies delivered strong gains. Among firms valued above Rs 1,000 crore, returns ranged from 258 to 429 percent. Sigma Advanced Systems topped the list with 429 percent, followed...",
+      "tickers": [
+        "LT"
+      ],
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms"
     },
     {
       "id": "cat-8",
-      "title": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
+      "title": "Brainbees Solutions among 8 stocks that closed below VWAP",
       "category": "Corporate",
       "impact": "Medium",
       "sentiment": "Mixed / Structural",
@@ -210,109 +211,109 @@
         "NIFTY"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-8-stocks-that-closed-below-vwap/slideshow/136968634.cms"
     }
   ],
   "stocks": [
     {
-      "id": "BHARTIARTL",
-      "symbol": "BHARTIARTL",
-      "name": "Bharti Airtel Ltd",
-      "sector": "Telecom",
-      "ltp": 1983.4,
-      "change": -1.66,
+      "id": "TECHM",
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Ltd",
+      "sector": "IT",
+      "ltp": 923.45,
+      "change": -2.87,
       "bias": "Bearish",
-      "note": "Prior range ₹1,966.90–₹2,022.90; watch 15-min ORB above ₹2,022.90 or below ₹1,966.90."
+      "note": "Prior range ₹921.25–₹949.10; watch 15-min ORB above ₹949.10 or below ₹921.25."
     },
     {
-      "id": "BAJFINANCE",
-      "symbol": "BAJFINANCE",
-      "name": "Bajaj Finance Ltd",
-      "sector": "NBFC",
-      "ltp": 1069.0,
-      "change": -1.47,
+      "id": "COALINDIA",
+      "symbol": "COALINDIA",
+      "name": "Coal India Ltd",
+      "sector": "PSU / Energy",
+      "ltp": 380.55,
+      "change": -2.01,
       "bias": "Bearish",
-      "note": "Prior range ₹1,057.60–₹1,087.50; watch 15-min ORB above ₹1,087.50 or below ₹1,057.60."
-    },
-    {
-      "id": "KOTAKBANK",
-      "symbol": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Banking",
-      "ltp": 515.35,
-      "change": -1.27,
-      "bias": "Bearish",
-      "note": "Prior range ₹511.65–₹521.15; watch 15-min ORB above ₹521.15 or below ₹511.65."
+      "note": "Prior range ₹380.50–₹388.00; watch 15-min ORB above ₹388.00 or below ₹380.50."
     },
     {
       "id": "HCLTECH",
       "symbol": "HCLTECH",
       "name": "HCL Technologies Ltd",
       "sector": "IT",
-      "ltp": 1436.6,
-      "change": -1.04,
+      "ltp": 1419.1,
+      "change": -1.66,
       "bias": "Bearish",
-      "note": "Prior range ₹1,418.20–₹1,476.00; watch 15-min ORB above ₹1,476.00 or below ₹1,418.20."
+      "note": "Prior range ₹1,414.20–₹1,456.90; watch 15-min ORB above ₹1,456.90 or below ₹1,414.20."
     },
     {
       "id": "DRREDDY",
       "symbol": "DRREDDY",
       "name": "Dr. Reddy's Laboratories",
       "sector": "Pharma",
-      "ltp": 1317.0,
-      "change": -0.75,
-      "bias": "Bearish",
-      "note": "Prior range ₹1,311.10–₹1,335.10; watch 15-min ORB above ₹1,335.10 or below ₹1,311.10."
-    },
-    {
-      "id": "LT",
-      "symbol": "LT",
-      "name": "Larsen & Toubro Ltd",
-      "sector": "Infra",
-      "ltp": 4258.3,
-      "change": -0.74,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹4,232.00–₹4,306.30; watch 15-min ORB above ₹4,306.30 or below ₹4,232.00."
-    },
-    {
-      "id": "TECHM",
-      "symbol": "TECHM",
-      "name": "Tech Mahindra Ltd",
-      "sector": "IT",
-      "ltp": 947.0,
-      "change": -0.58,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹928.10–₹963.95; watch 15-min ORB above ₹963.95 or below ₹928.10."
-    },
-    {
-      "id": "SUNPHARMA",
-      "symbol": "SUNPHARMA",
-      "name": "Sun Pharmaceutical Ind.",
-      "sector": "Pharma",
-      "ltp": 2149.0,
-      "change": -0.51,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹2,124.40–₹2,163.70; watch 15-min ORB above ₹2,163.70 or below ₹2,124.40."
+      "ltp": 1342.0,
+      "change": 1.57,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,294.40–₹1,354.90; watch 15-min ORB above ₹1,354.90 or below ₹1,294.40."
     },
     {
       "id": "TCS",
       "symbol": "TCS",
       "name": "Tata Consultancy Services",
       "sector": "IT",
-      "ltp": 2526.0,
-      "change": 0.49,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹2,489.60–₹2,552.80; watch 15-min ORB above ₹2,552.80 or below ₹2,489.60."
+      "ltp": 2493.7,
+      "change": -1.55,
+      "bias": "Bearish",
+      "note": "Prior range ₹2,491.90–₹2,552.00; watch 15-min ORB above ₹2,552.00 or below ₹2,491.90."
     },
     {
-      "id": "AXISBANK",
-      "symbol": "AXISBANK",
-      "name": "Axis Bank Ltd",
+      "id": "INFY",
+      "symbol": "INFY",
+      "name": "Infosys Ltd",
+      "sector": "IT",
+      "ltp": 1102.3,
+      "change": -1.41,
+      "bias": "Bearish",
+      "note": "Prior range ₹1,100.80–₹1,124.70; watch 15-min ORB above ₹1,124.70 or below ₹1,100.80."
+    },
+    {
+      "id": "BAJFINANCE",
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance Ltd",
+      "sector": "NBFC",
+      "ltp": 1080.8,
+      "change": 1.23,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,049.20–₹1,087.90; watch 15-min ORB above ₹1,087.90 or below ₹1,049.20."
+    },
+    {
+      "id": "TRENT",
+      "symbol": "TRENT",
+      "name": "Trent Ltd",
+      "sector": "Consumer",
+      "ltp": 3189.6,
+      "change": -1.1,
+      "bias": "Bearish",
+      "note": "Prior range ₹3,183.00–₹3,273.50; watch 15-min ORB above ₹3,273.50 or below ₹3,183.00."
+    },
+    {
+      "id": "KOTAKBANK",
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
       "sector": "Banking",
-      "ltp": 1399.0,
-      "change": 0.47,
-      "bias": "Catalyst Watch",
-      "note": "Prior range ₹1,375.00–₹1,400.00; watch 15-min ORB above ₹1,400.00 or below ₹1,375.00."
+      "ltp": 510.2,
+      "change": -0.79,
+      "bias": "Bearish",
+      "note": "Prior range ₹507.30–₹516.35; watch 15-min ORB above ₹516.35 or below ₹507.30."
+    },
+    {
+      "id": "ICICIBANK",
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Ltd",
+      "sector": "Banking",
+      "ltp": 1632.6,
+      "change": 0.78,
+      "bias": "Bullish",
+      "note": "Prior range ₹1,608.60–₹1,640.80; watch 15-min ORB above ₹1,640.80 or below ₹1,608.60."
     }
   ]
 }
