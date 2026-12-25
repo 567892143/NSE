@@ -1,6 +1,6 @@
 {
-  "updatedAtIst": "24 Dec 2026, 15:41 IST",
-  "sessionDate": "Thursday, 24 December 2026",
+  "updatedAtIst": "25 Dec 2026, 15:50 IST",
+  "sessionDate": "Friday, 25 December 2026",
   "scenarioBadge": "YELLOW — Selective / Two-Way",
   "niftyPivot": "25,343",
   "kpis": [
@@ -13,9 +13,9 @@
     },
     {
       "label": "BSE SENSEX",
-      "value": "82,965.33",
-      "delta": "+0.00 (+0.00%)",
-      "positive": true,
+      "value": "82,179.20",
+      "delta": "-786.12 (-0.95%)",
+      "positive": false,
       "sub": "Range 82,102.55–82,998.66"
     },
     {
@@ -27,24 +27,24 @@
     },
     {
       "label": "INDIA VIX",
-      "value": "12.58",
-      "delta": "-0.49 (-3.77%)",
+      "value": "12.66",
+      "delta": "-0.41 (-3.14%)",
       "positive": true,
       "sub": "Range 12.47–13.49"
     },
     {
       "label": "USD / INR",
-      "value": "₹92.92",
-      "delta": "+0.17 (+0.19%)",
+      "value": "₹92.93",
+      "delta": "+0.08 (+0.09%)",
       "positive": false,
-      "sub": "Range ₹92.70–₹93.00"
+      "sub": "Range ₹92.83–₹92.93"
     },
     {
       "label": "BRENT CRUDE",
-      "value": "$87.88",
-      "delta": "-2.77 (-3.06%)",
-      "positive": true,
-      "sub": "Range $87.41–$88.51"
+      "value": "$90.80",
+      "delta": "+0.15 (+0.17%)",
+      "positive": false,
+      "sub": "Range $89.48–$90.92"
     }
   ],
   "pivots": [
@@ -106,112 +106,110 @@
   "catalysts": [
     {
       "id": "cat-1",
-      "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
-      "category": "SEBI Rules",
-      "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
-      "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms"
-    },
-    {
-      "id": "cat-2",
-      "title": "Japan bond yields steady as government plans unchanged debt issuance",
-      "category": "Macro & RBI",
-      "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Governor Kazuo Ueda's comments on AI-driven inflation had limit...",
-      "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms"
-    },
-    {
-      "id": "cat-3",
-      "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-      "category": "Global & Commodities",
-      "impact": "High",
-      "sentiment": "Bullish",
-      "summary": "India's rupee rose eight paise to 92.71 against the dollar Thursday as Brent dropped 3.5 per cent after Trump signalled no immediate action against Iran. Cheaper oil eased pressure, but traders said firm dollar demand may limit recovery. Brent stood at USD 90....",
-      "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms"
-    },
-    {
-      "id": "cat-4",
-      "title": "India bonds hemmed in by debt supply, oil-led caution",
-      "category": "Macro & RBI",
-      "impact": "High",
-      "sentiment": "Bearish",
-      "summary": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. Benchmark 2036 bond yields held near Wednesday's close, up a...",
-      "tickers": [
-        "NIFTY",
-        "BANKNIFTY"
-      ],
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms"
-    },
-    {
-      "id": "cat-5",
-      "title": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
+      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
       "category": "Corporate",
       "impact": "Medium",
       "sentiment": "Bullish",
-      "summary": "REalloys shares surged 21% amid renewed US-China trade tensions and concerns over rare-earth export restrictions. Rising demand for alternative supply chains boosted critical-minerals stocks, despite ongoing volatility and uncertainty surrounding global trade ...",
+      "summary": "Here are the 10 biggest Nifty gainers of 2026.",
+      "tickers": [
+        "NIFTY"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms"
+    },
+    {
+      "id": "cat-2",
+      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Mixed / Structural",
+      "summary": "India’s growth story needs a broader push. Ahead of the Union Budget, this article outlines ten ideas to unlock capital, strengthen energy security, improve the investment climate and make trade agreements more effective. From sustaining public capex and easin...",
+      "tickers": [
+        "NIFTY"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms"
+    },
+    {
+      "id": "cat-3",
+      "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Bullish",
+      "summary": "Investor interest in cybersecurity stocks has picked up amid concerns that increasingly advanced AI models could expose weaknesses in existing security systems.",
+      "tickers": [
+        "NIFTY"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms"
+    },
+    {
+      "id": "cat-4",
+      "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Bullish",
+      "summary": "The following companies have been identified as the biggest wealth destroyers based on the percentage decline in their average market capitalisation between November 2025 and November 2026.",
       "tickers": [
         "LT"
       ],
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms"
+    },
+    {
+      "id": "cat-5",
+      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+      "category": "Global & Commodities",
+      "impact": "High",
+      "sentiment": "Bearish",
+      "summary": "Japan’s Nikkei slipped 0.3% Friday as semiconductor shares mirrored overnight losses among US chip stocks. Advantest, Tokyo Electron and SoftBank Group together subtracted 196 points, more than the index’s overall 161-point decline. Still, market breadth was p...",
+      "tickers": [
+        "NIFTY",
+        "BANKNIFTY"
+      ],
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms"
     },
     {
       "id": "cat-6",
-      "title": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
-      "category": "Macro & RBI",
+      "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+      "category": "SEBI Rules",
       "impact": "High",
       "sentiment": "Mixed / Structural",
-      "summary": "Emkay sees room for improvement in Indian equities, citing earnings, valuations, corporate and banking balance sheets, and foreign inflows. Its preferred stocks include HDFC Bank, Axis Bank, State Bank of India, Eternal, SBI Funds Management, Vedanta Aluminium...",
-      "tickers": [
-        "SBIN"
-      ],
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms"
-    },
-    {
-      "id": "cat-7",
-      "title": "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
-      "category": "Corporate",
-      "impact": "Medium",
-      "sentiment": "Bullish",
-      "summary": "Bosch led the list, closing at Rs 3,270 against a VWAP of Rs 3,041.71, a premium of about 7.5%. JBM Auto and BLS International Services followed with premiums of roughly 3.4% and 3.1%, closing at Rs 492.45 and Rs 284.31.",
-      "tickers": [
-        "NIFTY"
-      ],
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-3-stocks-closed-crossing-above-vwap-do-you-own-any/slideshow/137002421.cms"
-    },
-    {
-      "id": "cat-8",
-      "title": "Eternal among 3 stocks flashing White Marubozu pattern",
-      "category": "Global & Commodities",
-      "impact": "High",
-      "sentiment": "Mixed / Structural",
-      "summary": "The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow.",
+      "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including mergers, acquisition...",
       "tickers": [
         "NIFTY",
         "BANKNIFTY"
       ],
       "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-3-stocks-flashing-white-marubozu-pattern/slideshow/137002442.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
+    },
+    {
+      "id": "cat-7",
+      "title": "Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?",
+      "category": "SEBI Rules",
+      "impact": "High",
+      "sentiment": "Bullish",
+      "summary": "Hypersoft Technologies shares surged nearly 24% in a week after the company announced a 1:5 stock split and set December 30 as the record date. The stock hit four consecutive upper circuits, closing at  ₹101.68 on December 24.",
+      "tickers": [
+        "NIFTY",
+        "BANKNIFTY"
+      ],
+      "source": "Livemint Markets",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-split-24-return-in-7-days-4-upper-circuits-smallcap-it-stock-on-fire-ahead-of-record-date-do-you-own-it-11798190287153.html"
+    },
+    {
+      "id": "cat-8",
+      "title": "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
+      "category": "Corporate",
+      "impact": "Medium",
+      "sentiment": "Bearish",
+      "summary": "Bank Nifty prediction for Monday by experts: Bank Nifty index crashed 1,000 points or 1.5% in the week. Experts said that Bank Nifty has slipped below 20-DMA and trend remains sideways. Bank Nifty has support in the range of 61,800–62,500, while it may face re...",
+      "tickers": [
+        "NIFTY"
+      ],
+      "source": "Livemint Markets",
+      "url": "https://www.livemint.com/market/stock-market-news/bank-nifty-prediction-index-crashes-1-000-points-this-week-falls-below-20-dma-check-support-resistance-levels-11798191506579.html"
     }
   ],
   "stocks": [
@@ -283,7 +281,7 @@
       "ltp": 1329.5,
       "change": -1.15,
       "bias": "Bearish",
-      "note": "Prior range ₹1,331.80–₹1,350.80; watch 15-min ORB above ₹1,350.80 or below ₹1,331.80."
+      "note": "Prior range ₹1,329.50–₹1,350.80; watch 15-min ORB above ₹1,350.80 or below ₹1,329.50."
     },
     {
       "id": "ULTRACEMCO",
